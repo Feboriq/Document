@@ -2,11 +2,17 @@
 
 검토 기준은 2026년 12월 13일의 `com.feboriq.janggi` 0.1.0 (1)입니다. Play 제출용 서명 AAB의 SHA-256 앞 12자리는 `abccd9838359`입니다.
 
+[상세 설문 답변 및 근거](declarations.md) · [한국어 방침](privacy-policy.ko.md)
+
+**개인정보처리방침 URL**
+
+https://github.com/Feboriq/Document/blob/main/janggi/privacy-policy.md
+
 ## 앱 콘텐츠
 
 | 항목 | 현재 빌드 기준 입력안 |
 | --- | --- |
-| 개인정보처리방침 | [영문 원문](privacy-policy.md)을 공개 웹페이지로 게시하고 해당 페이지의 URL을 입력합니다. |
+| 개인정보처리방침 | 위 [영문 원문](privacy-policy.md) 열람 주소를 입력합니다. 상단에 한국어판 링크가 있습니다. |
 | 앱 액세스 | 모든 기능에 계정이나 유료 자격 없이 접근 가능. 닉네임은 로컬 표시 이름입니다. |
 | 데이터 보안 | 필수 사용자 데이터 유형을 수집하거나 공유하나요? **아니요**. 아래 정보는 기기 안에서만 처리합니다. |
 | 계정 생성 및 삭제 | 계정 생성 기능 없음. 계정 삭제 URL은 해당 없음. 전체 삭제는 Android 앱 정보에서 저장공간을 지우거나 앱을 제거합니다. |
@@ -15,7 +21,7 @@
 | 건강 앱 | 건강·의료 기능 없음. |
 | 정부 앱 · 뉴스 및 잡지 | 두 항목 모두 해당 없음. |
 | 결제 및 상호작용 | 인앱 구매, 확률형 상품, 도박, 채팅, 공개 게시물, 위치 공유 없음. |
-| 대상 연령 및 콘텐츠 | 운영자가 실제로 의도한 연령대를 선택합니다. 아동이 포함되면 가족 정책과 스토어 소재를 함께 검토합니다. |
+| 대상 연령 및 콘텐츠 | 만 5세 이하, 6~8세, 9~12세, 13~15세, 16~17세, 만 18세 이상 선택. |
 
 ## 심사자 확인 경로
 
@@ -33,6 +39,6 @@ IARC 설문에서 **게임**을 선택합니다. 장기판에서 기물을 움�
 
 - [ ] 모든 활성 트랙의 앱과 SDK가 위 응답과 일치하는지 확인합니다. 전송이 추가되면 데이터 유형, 목적, 공유 대상과 암호화 응답을 다시 작성합니다.
 - [ ] 로그인·지역 제한 없이 열리는 읽기 전용 HTML 페이지를 앱 내부와 Play Console 양쪽에서 확인합니다. 지원 이메일은 kjuns1@naver.com입니다.
-- [ ] 대상 연령을 확정하고 IARC 설문 결과와 콘솔의 추가 선언 요청을 확인합니다.
+- [ ] 지정한 대상 연령과 실제 사용성을 대조하고 IARC 설문 결과와 콘솔의 추가 선언 요청을 확인합니다.
 
 [앱 콘텐츠](https://support.google.com/googleplay/android-developer/answer/9859455?hl=ko) · [사용자 데이터](https://support.google.com/googleplay/android-developer/answer/10144311?hl=ko) · [데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=ko) · [금융](https://support.google.com/googleplay/android-developer/answer/13849271?hl=ko) · [건강](https://support.google.com/googleplay/android-developer/answer/14738291?hl=ko)

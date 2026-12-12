@@ -1,5 +1,7 @@
 # Janggi (장기) Privacy Policy
 
+[한국어 개인정보처리방침](privacy-policy.ko.md)
+
 FEBORIQ · `com.feboriq.janggi` · Effective December 13, 2026
 
 Janggi is an offline board game against a computer opponent. You can play without creating an account. Choose a nickname that does not reveal personal information. Anyone using your unlocked device may see it in your game record.
@@ -21,6 +23,10 @@ The profile remains until replaced or cleared. Android may evict cached records 
 1. Close Janggi and open **Android Settings → Apps → 장기 → Storage & cache**. Menu labels vary by device.
 2. Choose **Clear cache** to remove cached game records. Sound settings may remain.
 3. To erase all local settings and records, choose **Clear storage** or uninstall the game. This resets progress permanently.
+
+## Children and families
+
+This game is for all ages, including children. Use a made-up nickname. Do not enter your real name, school, address or contact details. There is no chat or public profile. Children should ask a parent or guardian for help with privacy questions or deleting a record.
 
 ## Privacy questions
 

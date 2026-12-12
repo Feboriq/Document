@@ -1,5 +1,7 @@
 # AutoRun (오토런) Privacy Policy
 
+[한국어 개인정보처리방침](privacy-policy.ko.md)
+
 FEBORIQ · `com.feboriq.autorun` · Effective December 13, 2026
 
 AutoRun asks Android to open apps you select, manually or when a rule matches. Rules can run in the background after startup, when charging starts or when a paired Bluetooth device connects. Android may delay or block a launch. AutoRun does not require an account.
@@ -23,6 +25,10 @@ AutoRun keeps settings in private Android app storage and disables app backup. I
 ## Delete your data
 
 Removing an app from your rules removes its saved rule and request time. Other settings can remain until changed or cleared. To erase all rules, device keys, timing records and preferences, open **Android Settings → Apps → AutoRun → Storage & cache → Clear storage** or uninstall AutoRun. This does not uninstall your selected apps or unpair Bluetooth devices.
+
+## Younger users
+
+AutoRun is intended for people aged 13 and over. If you share a device, remember that a launch rule may open another app where other people can see it. Review your rules with a trusted adult if you need help.
 
 ## Privacy questions
 

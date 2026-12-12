@@ -1,0 +1,18 @@
+{
+  "prAuthorLogin": "JunSungKang",
+  "assigneeLogin": "JunSungKang",
+  "reviewerLogin": "junsung-bot[bot]",
+  "requiredChecks": [
+    "Policy documents"
+  ],
+  "schemaVersion": 2,
+  "protectedBranches": [
+    "main"
+  ],
+  "mergeMethods": {
+    "main": "squash"
+  },
+  "checkProviders": {
+    "Policy documents": 15368
+  }
+}

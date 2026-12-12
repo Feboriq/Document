@@ -1,6 +1,6 @@
 # Chess (체스) · Google Play 신고서
 
-검토 기준은 2026년 12월 13일의 `com.feboriq.chess` 0.1.0 (1)입니다. 로컬 릴리스 AAB의 SHA-256 앞 12자리는 `ea34f1df066f`입니다.
+검토 기준은 2026년 12월 13일의 `com.feboriq.chess` 0.1.0 (1)입니다. Play 제출용 서명 AAB의 SHA-256 앞 12자리는 `3909f4b2249d`입니다.
 
 ## 앱 콘텐츠
 

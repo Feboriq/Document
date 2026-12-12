@@ -1,6 +1,6 @@
 # Janggi (장기) · Google Play 신고서
 
-검토 기준은 2026년 12월 13일의 `com.feboriq.janggi` 0.1.0 (1)입니다. 로컬 릴리스 AAB의 SHA-256 앞 12자리는 `f0b4170ed78b`입니다.
+검토 기준은 2026년 12월 13일의 `com.feboriq.janggi` 0.1.0 (1)입니다. Play 제출용 서명 AAB의 SHA-256 앞 12자리는 `abccd9838359`입니다.
 
 ## 앱 콘텐츠
 

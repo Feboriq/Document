@@ -1,6 +1,6 @@
 # AutoRun (오토런) · Google Play 신고서
 
-검토 기준은 2026년 12월 13일의 `com.feboriq.autorun` 1.0.1 (2)입니다. 로컬 릴리스 AAB의 SHA-256 앞 12자리는 `060cb585adae`입니다.
+검토 기준은 2026년 12월 13일의 `com.feboriq.autorun` 1.0.0 (1)입니다. Play 제출용 서명 AAB의 SHA-256 앞 12자리는 `ffc4a75ea2b4`입니다.
 
 ## 앱 콘텐츠
 

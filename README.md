@@ -1,22 +1,16 @@
-# Document
+# FEBORIQ · Android 앱
 
-Official English versions of our core manifestos and policy documents.
+앱별 `intro/index.html`은 소개 페이지입니다. Play Console의 개인정보처리방침 URL에는 **공개 방침** 주소를 사용합니다. `policy/` 아래에 한국어와 영어 원문, 공개 HTML, 신고 자료를 모았습니다.
 
-## FEBORIQ · Android apps
+| 앱 | 소개 | 공개 방침 | 원문 | 콘솔 입력 | 상세 설문 | 이용약관 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 체스 | [소개](https://feboriq.github.io/Document/chess/intro/) | [공개 방침](https://feboriq.github.io/Document/chess/policy/) | [한국어](chess/policy/privacy-policy.ko.md) · [English](chess/policy/privacy-policy.md) | [신고서](chess/policy/play-console.md) | [답변 및 근거](chess/policy/declarations.md) | [초안](chess/policy/terms-draft.md) |
+| 5mok · 오목 | [소개](https://feboriq.github.io/Document/fivemok/intro/) | [공개 방침](https://feboriq.github.io/Document/fivemok/policy/) | [한국어](fivemok/policy/privacy-policy.ko.md) · [English](fivemok/policy/privacy-policy.md) | [신고서](fivemok/policy/play-console.md) | [답변 및 근거](fivemok/policy/declarations.md) | [초안](fivemok/policy/terms-draft.md) |
+| 장기 | [소개](https://feboriq.github.io/Document/janggi/intro/) | [공개 방침](https://feboriq.github.io/Document/janggi/policy/) | [한국어](janggi/policy/privacy-policy.ko.md) · [English](janggi/policy/privacy-policy.md) | [신고서](janggi/policy/play-console.md) | [답변 및 근거](janggi/policy/declarations.md) | [초안](janggi/policy/terms-draft.md) |
+| AutoRun | [소개](https://feboriq.github.io/Document/autorun/intro/) | [공개 방침](https://feboriq.github.io/Document/autorun/policy/) | [한국어](autorun/policy/privacy-policy.ko.md) · [English](autorun/policy/privacy-policy.md) | [신고서](autorun/policy/play-console.md) | [답변 및 근거](autorun/policy/declarations.md) | [초안](autorun/policy/terms-draft.md) |
 
-The English and Korean privacy notices are for users. The Korean submission guides are public working instructions for the publisher.
+[개발자 계정 거래자 신고](common/trader-status.md) · [AutoRun 접근 고지와 동의](autorun/policy/consent.md)
 
-| App | English | 한국어 | 콘솔 입력 | 상세 설문 |
-| --- | --- | --- | --- | --- |
-| 체스 | [Privacy Policy](chess/privacy-policy.md) | [개인정보처리방침](chess/privacy-policy.ko.md) | [신고서](chess/play-console.md) | [답변 및 근거](chess/declarations.md) |
-| 5mok | [Privacy Policy](fivemok/privacy-policy.md) | [개인정보처리방침](fivemok/privacy-policy.ko.md) | [신고서](fivemok/play-console.md) | [답변 및 근거](fivemok/declarations.md) |
-| 장기 | [Privacy Policy](janggi/privacy-policy.md) | [개인정보처리방침](janggi/privacy-policy.ko.md) | [신고서](janggi/play-console.md) | [답변 및 근거](janggi/declarations.md) |
-| AutoRun | [Privacy Policy](autorun/privacy-policy.md) | [개인정보처리방침](autorun/privacy-policy.ko.md) | [신고서](autorun/play-console.md) | [답변 및 근거](autorun/declarations.md) |
+신고서와 약관 초안은 검토용입니다. GitHub Pages에는 각 앱의 소개와 방침 HTML만 게시합니다. 제출 전 활성 트랙 전체와 SDK, 파일 해시, 배포 국가를 대조하고 로그아웃 상태에서 주소를 확인하세요. 세 게임은 전 연령, AutoRun은 만 13세 이상을 대상으로 합니다. 실제 콘텐츠 등급은 IARC 설문 결과를 따릅니다.
 
-## Public reading URLs
-
-The English notice links to the Korean version. Use the rendered notice linked above in Play Console and inside the app. Check the page while signed out. Do not use a repository editing URL, raw download or PDF.
-
-Before each release, compare the worksheets with every active build and SDK. Verify audience suitability and submit the rating questionnaire in Play Console. Update the effective date when the policy changes.
-
-[Google Play user data requirements](https://support.google.com/googleplay/android-developer/answer/10144311) · [Data safety guidance](https://support.google.com/googleplay/android-developer/answer/10787469)
+[Google Play 사용자 데이터 정책](https://support.google.com/googleplay/android-developer/answer/10144311) · [데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469)

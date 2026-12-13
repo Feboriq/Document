@@ -10,11 +10,9 @@
 
 만 12세 이하 세 구간은 선택하지 않습니다. 성인 전용 제한은 사용하지 않습니다. 기기 자동화 도구로서 미취학 아동을 겨냥한 캐릭터나 놀이를 제공하지 않습니다. 국가에 따라 13~17세도 아동에 해당할 수 있으므로 배포 지역 기준으로 가족 정책을 확인합니다. 아동 대상 광고나 소셜 기능은 없습니다.
 
-**앱 선택 전 고지 문구**
+**접근 전 고지와 동의**
 
-> AutoRun은 실행할 앱을 고를 수 있도록 이 기기에서 열 수 있는 앱 목록을 확인합니다. 선택한 앱의 패키지명과 서명 확인값을 기기에 저장하고, 조건이 맞으면 백그라운드에서 실행을 요청합니다. 목록과 규칙은 외부로 보내지 않습니다.
-
-블루투스 사용 전에는 [기본 신고서의 별도 고지](play-console.md)를 표시하고 사용자가 동의할 때만 권한을 요청합니다. 두 문구는 구현용 초안입니다.
+[화면 문구와 철회 방법](consent.md)을 확인합니다. 처음에 ‘동의하고 시작’을 눌러야 앱 목록을 읽습니다. 블루투스는 별도로 ‘동의하고 계속’을 누른 뒤 필요한 시스템 권한을 요청합니다. 앱 설정에서 동의를 철회해도 규칙은 보존됩니다.
 
 ## 앱 액세스
 
@@ -22,7 +20,7 @@
 
 **심사용 영문 설명**
 
-> No account or subscription is required. Select a launchable app, enable charging and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, grant Nearby devices access if prompted, select it and reconnect it. To test startup, enable the boot rule, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
+> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging, tap “저장” (Save) and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select the device, tap “저장” and reconnect it. To test startup, enable the boot rule, tap “저장”, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
 
 ## 데이터 보안
 
@@ -47,7 +45,7 @@
 
 - **후속 문항** — 전송 데이터가 없어 수집 목적, 필수·선택 수집, 임시 처리, 전송 중 암호화에 대해 별도 데이터 유형을 등록하지 않습니다. 독립 보안 검토 인증을 주장하지 않습니다.
 - **계정 생성 방법** — 앱에서 계정을 만들 수 없음. 외부 계정 로그인도 없음. 계정 삭제 웹 주소는 해당 없음.
-- **데이터 삭제** — 서버에 보유한 앱 기록이 없어 별도 서버 삭제 요청 페이지가 없습니다. 규칙 제거로 개별 설정을, 저장공간 삭제로 모든 로컬 기록을 지웁니다. 권한 철회만으로 설정이 지워지지는 않습니다.
+- **데이터 삭제** — 서버에 보유한 앱 기록이 없어 별도 서버 삭제 요청 페이지가 없습니다. 선택한 앱의 삭제를 AutoRun이 확인하면 해당 규칙을 지우며, 저장공간 삭제로 모든 로컬 기록을 지웁니다. 권한 철회만으로 설정이 지워지지는 않습니다.
 
 ## IARC 콘텐츠 등급
 

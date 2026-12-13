@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>AutoRun · FEBORIQ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.72 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header,main,footer{width:min(1120px,89%);margin:auto}
+header,footer,nav,.brand{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.35rem 0;border-bottom:1px solid var(--line)}
+footer{border:0;border-top:1px solid var(--line);font-size:.9rem;margin-top:3.5rem;padding-bottom:2.5rem}
+.brand{letter-spacing:.105em;font-weight:850;gap:.65rem}
+.brand img{width:34px;border-radius:10px;background:#102a56}
+a{color:inherit;text-underline-offset:.32rem;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+nav{font-size:.93rem}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(3rem,7vw,6.5rem);line-height:1.08;letter-spacing:-.065em}
+h2{font-size:1.3rem;line-height:1.4;letter-spacing:-.035em;margin:0 0 .55rem}
+p{color:var(--text)}
+.lead{font-size:clamp(1.05rem,1.6vw,1.24rem);max-width:32em;margin-top:1.55rem}
+.kicker{font-size:.88rem;font-weight:800;letter-spacing:.12em;color:var(--accent);margin-bottom:1.15rem}
+small{font-size:.9rem;letter-spacing:.015em}
+.split,.features{display:grid;align-items:center;gap:clamp(1.5rem,4vw,4rem)}
+.split{grid-template-columns:1fr 1fr;padding:clamp(2rem,5vw,5rem) 0}
+.features{grid-template-columns:repeat(3,1fr);align-items:start}
+.features section{border-top:1px solid var(--line);padding-top:1.5rem}
+@media(max-width:740px){
+header,footer,nav{gap:.95rem}header,footer{padding:1.1rem 0}nav{font-size:.88rem}
+.split,.features{grid-template-columns:1fr}
+.features section{padding-top:1.1rem}footer{margin-top:2.5rem}
+}
+
+:root{--bg:white;--fg:#0b2044;--text:#405471;--accent:#0758d3;--line:#cddbef}
+.split{grid-template-columns:1.1fr 1fr}
+h1{font-size:clamp(3.35rem,7.6vw,6.7rem);color:var(--accent)}
+h1+p{color:var(--fg);font-weight:750;font-size:clamp(1.5rem,3vw,2.55rem);line-height:1.28;margin-top:1.1rem;letter-spacing:-.04em}
+.flow{border-radius:2rem;background:linear-gradient(145deg,#0552df,#206bef 55%,#0744ba);padding:clamp(1.2rem,4vw,3rem);color:white}
+.flow figcaption{font-weight:700;margin-bottom:1.5rem}
+.step{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:1.1rem;padding:1.15rem;color:#10274e;box-shadow:0 7px 20px #00104024}
+.step b,.step small{display:block}.step small{color:#405471}
+svg{flex:none;width:46px;height:46px;border-radius:14px;background:#e5efff;stroke:#0054e5;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;padding:9px}
+.wait{margin-left:2.45rem;border-left:2px dashed #ffffffad;padding:1.4rem 1rem;font-size:.96rem}
+.step:last-child svg{background:#d5faf1;stroke:#007562}
+.features{gap:1.6rem}.features h2{display:flex;align-items:center;gap:.7rem}
+.note{padding-top:2rem;font-size:.95rem;color:#475976}
+@media(max-width:740px){.split{grid-template-columns:1fr}.flow{border-radius:1.35rem}.step{padding:.85rem}.wait{margin-left:2.2rem}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAADD5JREFUeNrtWQl0VeW13v/+zzk3EhBCQmYCGe4UJoEAMQyFMAZkqDKkCCa5NyQkQawizr46oLUOOC3RYuurReVRrb5iHN6zi9b1fIrVV5XKKBAImchMkjvfc7++c2+gdLV9zwFd2nW/tf6Ve2/uuev/zt7729/+D1EUUUQRRRRRRBFFFFFEEUUUUUQRRRRR/FPj2BA1c/8gU8q3doPvUiwdZ3XIKUXJbiTFXk9KTh1p8R+R6Uv/ZkuqTGxMkjedSFB/djxOm/KtI12fpOS3pspnu+18ui+f4ZnL8K5i+MoZXgfDU8xwFQn05HOowybrW9PkW01DlUdPDFCrjqqmogM0YNJHFDvmQyV2zGdDYia3ZirLunLl3V1W/qAzR+qtGfKzhkSl+FtH/PhQzXYqTn7YZWb4FwqENgmEnmeE9jH0gwz9vxjBnYzA/QzvjRKeGgmPQ8KzUsK1iOGeL+CdLaDPIWA2ATMIgQJCXx7jzGgOdmTy402Jato3QuboRcrwxgRldUuK/MnpdH6+NYN/0zaCX2rPEI+3pbOzJZ5z64hNn5BCByhGOzlULWjNUl7tmS7hrVTgfkKB+xMNnhYN3t9KBO8R0FcSghMIITMBowmY3E90MSGwUqBtZQz2L4nDWzPS8ey4HNyfk+t9IN1+72ekaN8I6ZMJWmpzinymPYsDPRMYnhkMzxyGe5mEe42Eu1yBq1LCVS7hWsNwfZ/hWSIQuJyAUgJuJ+A5Av5IQDcBhwl4kuAvYZwaH4P3M+Pw6uh0PJ1nwR0FE1FWMAuFeQthG7sc8blXgc3loJz1IHMNyGqsKpCtAl878VNJCjUlylc6RjC8BQL6KoHgRgHvAwqwu5/QUQLqCWggoJGAOkbfPg1NvxuIT1+Kx55fpOOFn5rx0GPjcO0dU7F89RxMnbYY5vHFiLOWQFjLQfZKkK0GZNkAMhurGmRZD7JWgG3lUG1OmOxOxNgcMFkdUC1liDWvnf31CtYwJftkgnqoPY3hN+qvUsD3IAPvMfAp4fe/TMW/XJeHstUzcdll85E/cwksBauQlLcWA8Y6QNZ1oKxq0PBqUGoNKLkGlFoFyqwCWQzC6yDtEXKa1QGTQdJ4bXNCsZVDWp1h8sK2LrKs5RAWp/FXZ6vzkq+/jw5W5rWnyaP+QgF9o4DvBRmO9oEdccjNXwFKr4mQy6wGZfeTslaEN6vkroOWWw7TKGdkjXZCG+WEOsoJxV4OaVsHPksqvPpJ2ir+Qvj8/xvELc4uYS675psQudzGOPlkVxbDX8QI3MzwvqoAfxLYd+9Q0MjKcHRjRjug5TqhGoTOkrL3EztLxhp5r1jLw5GNRNhxbhnpbERfsTogreVnb4qPrc4GtjrfERbnM9LqqGRz6fCvlfQuLY2ODdbua05X3N1jGb5FAtgcESq8RsCLBNxAyBj1Awh7eThFI9Gq+JvoGUTOprVic0bq217VQ/aa/WS9+g3KqX6Ksms2U9Z1K8l82xQad18GTX8wlubdQgumLfhqZZuoDKuL1+YcGqxZPvdFHXF0TddwgneagG8No6dKQ/MPB+DI5sH44PoE/GdpGl6eNxI1Y6eCsmvCBP9uuhrkbeWGOh+nsTfMoTE/smcNX569MzljTv0I7Xo9l57GJKrFDHoXs+kDzKL3MIV2B8z0cG+cuOokaeatlPXFstVkok6LLGofKZ9uSZUvnkpUyuqGaernu9q+gZ4bNvz3L9nTsW2WDT+aOhYbJ+ehpGAqvj+rEHMXzMP0hQsxpWgRJsxfiomzF6No1nwMHlXSr85/S95I5V+npq5FCq3py6Y3XJcQ3EUMbxXD86gCz2sqvP+twvu2Am+thG+HROBhhv9Ghmc1o3cao8si959OktubB8r1jazMbyBlWgPJWQ1CXt6SqGzomCAf6ZnJ7/fOYJwZz+iy8Z62DDnzi6dLnPKrXqsIuypMI2A5AVsIeJOAYwScIaCPgJMEvEPALkL9bYNAloqwwJ0rAVsFTDYHKPtqPGTPhW88oa1Qg8uhwLtVwveuCn+rgkCLguBeRuhfRcQXlBCwjBBaQvCuFtCvMT4XwJ0CwVsFApsZ/usY/psY/tsFAncKBG4R8FcKuBeKhjPj2fmla+XEEMXRlsHoHcNwz5TwbVbg/TcFnj0q3G8pcO9S4H5MwnW7hLtaorNYAxYQ7PYV4f58rgys68KqTjmVWFE4E7irXzde/19yH0c8Quh/GJ7nFXTerKJp1QAcunQQ9pqH4j/Sk7EzeSRqE5KPd1wsXm5KUOs7Rkr0TGK4lwr4KgT8mwR8mwU81QKeVeJwz0RxcyMpQ7/imBhDjcMkeqwCgeWM0COM4MuM4L8zgi8wAj9lBB5k+G+V8FVL9Bar4Ug9WTAKZKkJR1ucdwOkIXTmCiycMx+XLZ6PmYsWYVLRUthnXIERE4uRmLsGg2ylUC0OkOHoLBUgqyGM6yPrkpsuPbu3D2NjqU7Vcho0dUljjOJoknJlI/GEI6SqF0zxT8Qr17ZnMII/kNC3SwTfZIT2SuBTBupEJOX396d9LQE7CH0/0SJ93O6MqP5f9e5Iq6Msw+SsB2VVgrIqQOZ+bTC6hj1yrWqLtD3NUgaTpRRDzWuWG3u6J330BePXmChjjsSpUz8epP39s4CGePmx4eX1hxnBtyLTmLdFQ0vDQBw+nIA/vJ+CN2sz8NzPc/DgPWNw7+bxmDZ3MSi7Mhztc+bkPPJGSRg29SKDoN0BaTfan2FxK/qX8X2j35chxlLiibVc9URm1hUXbJBpTlSpdYQsaUyTO04Nk5VH41TxD7/clib9upMRfJYRrGXoewS692j4pDYOb+7OwC93WrH14bG45do8bCqehLyJy8Juz4ggnXNu5WHShl0lo/XZqwKUu6GObFV/VMzOvWnZxe/kZV62Z2HG7N8Up8/YtjZp6jXLBn+vcDQtGnihSNexmtA9Vm7qHsN1XTZubx0hb6lP4P//QsPhhTYKBO9jBO9nBB9h4HkRES03AegfagwDdBdhXN7lYd8e9uX9qW+QNz4bbFn70nPJIyzvJwwu7kimxwM59B4mUgdmErCUgKsIqCSgghBcTehbINCWpzQ2ZmovNg9UiutITfg8ZP9EqnqS5ISmRN7Ylc9vuOYxXLMFeidzZ6ddLv9Cd65jpDytr2UEKxlBh4B+ByO4WyJwUMJ/RIG/ltF7rwqsIVw3Ph+UsyFct2drn/vJj8xZge5kQmuWgjN5En0LJTyVEt4HJLy1Knz7NPiM39unIPCuhP4GI7SLgacEQlsEAuvD7Sys+p1mrmsbLn/XliJfaUviX7Wl8CvtGfx2p50/O/M96XIXM3zVAv4NDN+VAr2zeFdLksz8UqlzOln5uW8WI7CIEbhcQH9AQN/NCL4uEHxSILCFEbqBcHhtXLjlmeyOc4JnzADhnm+txEfjh0AvJASvZIRuFdBfYOj7JPR2BcETEvpvGfo2Af16QmAVwTtXwDNdwD1NwDNfILBWANcL4G4B3CMQuktAv5uh38/QHxUIbRcIPSPCr303CrhW8B86LeLKt+krSsexGDW+yyrhmyQiY+5tAsHtjOBWhv4Uw7VLBfYQ8ucsA+VUnCd868IzuWGHt8wYF05rz50KgrsYwYMKggbxwwz91wL6TQT/EoHeCQyj5E4ny2ON8XJ3Q5zyWGOc+lDDxcrOpiHyUGsSo9Mi0TOZ0Rc+YGG4lzNcywR654qG7oliV0cCrzxIfGFPfpqTlJu7Rgq4xwnopRHnZdwI3zYJ7CU8vc0GSq2GaVQZhKVf9Ix+n1OBvOlLge0E18sK9PcYwY8YwT0M/RmB4CYBb5FAdy77TqfwE/VxysQDiYP+z70cGnhRzFGppR4nNfMYKcOPknbxN3LM1ZykPNGWwvBMEdCvFGE98F3NOPNjE0y2snDPFuepvjG+kqUcp+6IRXCbQPBRAX2LkeICgRIBd6FAt5UPNA/jou/Mw4OGBM3RnKSgN1fANVuGlbs4rxBkXh8ebM6lvkHeXIVf5OcARQTXXAlvoYCrQODMOO5pH8mPnRyoZHwnn6CcStCUkwnajq4Uwm5bOshWBZO1tL/nOyGtkeOteZlzT/Ql0sdH00yvtaQrW5sS5RXHYmTiP9XjpKTs4tfJUnZcmMuOCEvZEWEuPSjMJa+wufTS6MO2KKKIIooooogiiiiiiCKKKKKIIooovlv4MyFjPBkdshHoAAAAAElFTkSuQmCC">FEBORIQ</div>
+<nav aria-label="앱 안내"><a href="../policy/index.html">개인정보처리방침</a><a href="mailto:kjuns1@naver.com">문의</a></nav></header>
+<main>
+<div class="split"><section><h1>AutoRun</h1><p>차에 타면<br>지도가 열리도록.</p>
+<p class="lead">자주 쓰는 앱과 실행 조건을 한 번만 연결해 두세요. 선택한 기기가 연결되면 AutoRun이 Android에 앱 실행을 요청합니다.</p></section>
+<figure class="flow"><figcaption>블루투스 규칙 예시</figcaption>
+<div class="step"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 6l13 12-6 4V2l6 5L5 18"/></svg><div><small>연결 감지</small><b>내 자동차</b></div></div>
+<div class="wait">3초간 연결 유지</div>
+<div class="step"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17m6-14v17"/></svg><div><small>앱 실행 요청</small><b>지도</b></div></div></figure></div>
+<div class="features"><section><h2>부팅 후</h2><p>휴대폰을 다시 켜고 처음 잠금을 해제할 때 열 앱을 고르세요.</p></section>
+<section><h2>충전 시작</h2><p>충전기를 연결한 상태가 3초간 유지되면 선택한 앱의 실행을 요청합니다.</p></section>
+<section><h2>블루투스 연결</h2><p>페어링된 기기 중 직접 선택한 기기에만 반응합니다. 블루투스 권한은 선택 사항입니다.</p></section>
+</div>
+<section class="note"><h2>실행 순서와 대기 시간</h2><p>첫 실행은 최대 300초까지 늦출 수 있습니다. 여러 앱은 최소 3초 간격으로 요청하며, 같은 앱의 재실행 제한을 설정할 수 있습니다. Android의 백그라운드 제한이나 절전 설정에 따라 앱이 열리지 않거나 실행이 늦어질 수 있습니다.</p></section>
+</main>
+<footer><b>AutoRun · Android</b><small>만 13세 이상 대상 · 기기에만 규칙 저장</small><a href="../policy/index.html#en" lang="en">Privacy Policy</a></footer>
+</body>
+</html>

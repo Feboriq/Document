@@ -57,16 +57,16 @@ article + article { margin-top: 4rem; border-top: 3px solid #173969 }
 <table>
 <thead><tr><th>항목</th><th>이용 목적과 저장 방식</th></tr></thead>
 <tbody>
-<tr><td>실행 가능한 앱</td><td>검색 목록을 표시하려고 앱 이름, 패키지명, 실행 화면 정보를 읽습니다. 선택한 앱의 패키지명과 서명 인증서 지문을 저장해 실행 전에 같은 앱인지 확인합니다.</td></tr>
-<tr><td>페어링된 블루투스 기기</td><td>기기 선택과 연결 확인을 위해 권한이 있을 때 이름·주소와 페어링·연결 상태 변화를 읽습니다. 선택한 주소는 설치별 난수와 함께 SHA-256으로 변환한 가명값으로 저장합니다. 난수도 이 기기에 보관합니다. 원래 주소와 기기 이름은 규칙 설정에 저장하지 않습니다.</td></tr>
+<tr><td>실행 가능한 앱</td><td>동의 후 검색 목록을 표시하려고 앱 이름, 아이콘, 패키지명, 실행 화면 정보를 읽습니다. 선택한 앱의 패키지명과 서명 인증서 지문을 저장해 실행 전에 같은 앱인지 확인합니다.</td></tr>
+<tr><td>페어링된 블루투스 기기</td><td>기기 선택과 연결 확인을 위해 별도 동의와 권한이 있을 때 이름·주소와 페어링·연결 상태 변화를 읽습니다. 선택한 주소는 설치별 난수와 함께 SHA-256으로 변환한 가명값으로 저장합니다. 난수도 이 기기에 보관합니다. 원래 주소와 기기 이름은 규칙 설정에 저장하지 않습니다.</td></tr>
 <tr><td>실행 규칙과 상태</td><td>부팅과 충전 상태를 확인합니다. 조건, 활성화 여부, 순서, 지연 및 재실행 제한, 부팅 횟수, 최근 실행 요청 시점을 저장해 설정을 적용하고 중복 요청을 막습니다.</td></tr>
 </tbody>
 </table>
 <h2>권한과 선택권</h2>
-<p>Android 12 이상에서는 블루투스 조건에 <strong>주변 기기</strong> 권한이 필요합니다. 이전 버전은 블루투스 권한을 사용합니다. 거절해도 부팅과 충전 조건은 사용할 수 있습니다. 지원되는 기기에서 <strong>설정 → 앱 → AutoRun → 권한</strong>으로 이동해 권한을 철회할 수 있습니다. 규칙을 끄거나 권한을 철회해도 기존 설정은 남을 수 있습니다.</p>
+<p>앱 목록 동의가 없으면 자동 실행이 중지됩니다. 두 동의 상태는 기기에 저장하며 앱 설정에서 블루투스 동의만 또는 두 동의를 모두 철회할 수 있습니다. 다시 동의하면 남아 있는 규칙이 작동할 수 있습니다. Android 12 이상에서는 블루투스 조건에 <strong>주변 기기</strong> 권한이 필요합니다. 이전 버전은 블루투스 권한을 사용합니다. 거절해도 부팅과 충전 조건은 사용할 수 있습니다. 지원되는 기기에서 <strong>설정 → 앱 → AutoRun → 권한</strong>으로 이동해 권한을 철회할 수 있습니다. 규칙을 끄거나 권한을 철회해도 기존 설정은 남을 수 있습니다.</p>
 <h2>보호와 삭제</h2>
 <p>설정은 Android 앱 전용 저장공간에 보관하며 앱 백업을 사용하지 않습니다. 기록을 기기 밖으로 보내거나 판매하지 않으며 광고·분석 서비스를 사용하지 않습니다. 선택한 앱을 열 때 앱 목록이나 기기 정보, 규칙을 함께 보내지 않습니다. 열린 앱에는 해당 앱의 개인정보처리방침이 적용됩니다.</p>
-<p>실행 목록에서 앱을 제거하면 해당 규칙과 요청 시점이 삭제됩니다. 다른 설정은 변경하거나 지울 때까지 남을 수 있습니다. 모든 규칙과 기기 식별값, 시간 기록, 설정을 지우려면 <strong>Android 설정 → 앱 → AutoRun → 저장공간 및 캐시 → 저장공간 삭제</strong>를 선택하거나 AutoRun을 제거하세요. 선택했던 다른 앱과 블루투스 페어링은 유지됩니다.</p>
+<p>선택한 앱을 삭제하고 AutoRun이 이를 확인하면 해당 규칙과 요청 시점이 삭제됩니다. 다른 설정은 변경하거나 지울 때까지 남을 수 있습니다. 모든 규칙과 기기 식별값, 시간 기록, 설정을 지우려면 <strong>Android 설정 → 앱 → AutoRun → 저장공간 및 캐시 → 저장공간 삭제</strong>를 선택하거나 AutoRun을 제거하세요. 선택했던 다른 앱과 블루투스 페어링은 유지됩니다.</p>
 <h2>개인정보 문의</h2>
 <p>FEBORIQ <a href="mailto:kjuns1@naver.com">kjuns1@naver.com</a>으로 앱 이름(AutoRun)과 문의 내용을 보내 주세요. 이메일로 직접 문의하면 발신 주소와 보내신 내용을 받아 답변하는 데 사용합니다. 민감한 정보는 보내지 마세요.</p>
 </article>
@@ -82,17 +82,17 @@ article + article { margin-top: 4rem; border-top: 3px solid #173969 }
 <table>
 <thead><tr><th>Information</th><th>Purpose and storage</th></tr></thead>
 <tbody>
-<tr><td>Launchable apps</td><td>AutoRun reads launcher labels, package names and launch activities to show a searchable list. For selected apps it saves the package name and a fingerprint of the signing certificate to check the target before launch.</td></tr>
-<tr><td>Paired Bluetooth devices</td><td>With Bluetooth access, AutoRun reads paired device names and addresses and receives pairing and connection events. It uses names for selection and addresses for matching. It stores a SHA-256 hash of a selected address with a random value unique to this installation. It keeps that value locally. The hash is a pseudonym. Raw addresses and device names are not saved in the rule settings.</td></tr>
+<tr><td>Launchable apps</td><td>With your consent, AutoRun reads launcher labels, icons, package names and launch activities to show a searchable list. For selected apps it saves the package name and a fingerprint of the signing certificate to check the target before launch.</td></tr>
+<tr><td>Paired Bluetooth devices</td><td>With separate consent and Bluetooth permission, AutoRun reads paired device names and addresses and receives pairing and connection events. It uses names for selection and addresses for matching. It stores a SHA-256 hash of a selected address with a random value unique to this installation. It keeps that value locally. The hash is a pseudonym. Raw addresses and device names are not saved in the rule settings.</td></tr>
 <tr><td>Launch rules and device events</td><td>AutoRun checks startup and charging state. It saves enabled switches, triggers, order, delays, cooldowns, boot counters and recent request times to apply your choices and prevent duplicate requests.</td></tr>
 </tbody>
 </table>
 <h2>Permissions and controls</h2>
-<p>On Android 12 or later, allow <strong>Nearby devices</strong> to use Bluetooth rules. Older versions use the Android Bluetooth permission. You can decline and still use charging and startup rules. On supported devices, revoke permission in <strong>Settings → Apps → AutoRun → Permissions</strong>. Turning off a rule or revoking access stops that feature but can leave settings in place.</p>
+<p>Without app list consent, automatic launches stop. AutoRun stores both choices locally. In the app settings, withdraw Bluetooth consent alone or both consents. Saved rules can resume if you consent again. On Android 12 or later, allow <strong>Nearby devices</strong> to use Bluetooth rules. Older versions use the Android Bluetooth permission. You can decline and still use charging and startup rules. On supported devices, revoke permission in <strong>Settings → Apps → AutoRun → Permissions</strong>. Turning off a rule or revoking access stops that feature but can leave settings in place.</p>
 <h2>Protection and sharing</h2>
 <p>AutoRun keeps settings in private Android app storage and disables app backup. It does not send these records off your device, sell them or use advertising or analytics services. It asks Android to launch the chosen app without attaching your app list, Bluetooth details or rules. Each app you open handles its own data under its own policy.</p>
 <h2>Delete your data</h2>
-<p>Removing an app from your rules removes its saved rule and request time. Other settings can remain until changed or cleared. To erase all rules, device keys, timing records and preferences, open <strong>Android Settings → Apps → AutoRun → Storage &amp; cache → Clear storage</strong> or uninstall AutoRun. This does not uninstall your selected apps or unpair Bluetooth devices.</p>
+<p>When you uninstall a selected app and AutoRun detects this, it deletes the saved rule and request time for that app. Other settings can remain until changed or cleared. To erase all rules, device keys, timing records and preferences, open <strong>Android Settings → Apps → AutoRun → Storage &amp; cache → Clear storage</strong> or uninstall AutoRun. This does not uninstall your selected apps or unpair Bluetooth devices.</p>
 <h2>Younger users</h2>
 <p>AutoRun is intended for people aged 13 and over. If you share a device, remember that a launch rule may open another app where other people can see it. Review your rules with a trusted adult if you need help.</p>
 <h2>Privacy questions</h2>

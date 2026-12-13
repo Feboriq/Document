@@ -1,18 +1,18 @@
 # Janggi (장기) · Google Play 신고서
 
-검토 기준은 2026년 12월 13일의 `com.feboriq.janggi` 0.1.0 (1)입니다. Play 제출용 서명 AAB의 SHA-256 앞 12자리는 `abccd9838359`입니다.
+검토 기준은 2026년 12월 13일의 `com.feboriq.janggi` 0.1.0 (1)입니다. 제출 후보 AAB의 SHA-256은 `da943fdcdfb1a69da696ba68f14f4cfa37a85321d86ade4fc16508f20aebc174`입니다.
 
 [상세 설문 답변 및 근거](declarations.md) · [한국어 방침](privacy-policy.ko.md)
 
 **개인정보처리방침 URL**
 
-https://github.com/Feboriq/Document/blob/main/janggi/privacy-policy.md
+https://feboriq.github.io/Document/janggi/policy/
 
 ## 앱 콘텐츠
 
 | 항목 | 현재 빌드 기준 입력안 |
 | --- | --- |
-| 개인정보처리방침 | 위 [영문 원문](privacy-policy.md) 열람 주소를 입력합니다. 상단에 한국어판 링크가 있습니다. |
+| 개인정보처리방침 | 위 한국어·영어 공개 주소를 입력합니다. [영문 원문](privacy-policy.md)도 확인합니다. |
 | 앱 액세스 | 모든 기능에 계정이나 유료 자격 없이 접근 가능. 닉네임은 로컬 표시 이름입니다. |
 | 데이터 보안 | 필수 사용자 데이터 유형을 수집하거나 공유하나요? **아니요**. 아래 정보는 기기 안에서만 처리합니다. |
 | 계정 생성 및 삭제 | 계정 생성 기능 없음. 계정 삭제 URL은 해당 없음. 전체 삭제는 Android 앱 정보에서 저장공간을 지우거나 앱을 제거합니다. |
@@ -36,6 +36,9 @@ https://github.com/Feboriq/Document/blob/main/janggi/privacy-policy.md
 IARC 설문에서 **게임**을 선택합니다. 장기판에서 기물을 움직여 상대 기물을 잡고 궁을 압박합니다. 실제 인물의 상해, 유혈, 성적 묘사나 실제 금전 보상은 없습니다. 말이나 돌의 표현을 설문 설명에 대조해 답하고 산출된 지역별 등급을 검토합니다.
 
 ## 제출 직전 확인
+
+- [ ] [계정 거래자 신고](../../common/trader-status.md)를 확인하고 거래자 앱이면 [이용약관 초안](terms-draft.md)을 확정한 뒤 공개 URL을 등록합니다.
+- [ ] 업로드 파일의 SHA-256을 위 값과 대조하고 이미 사용한 버전 코드는 재사용하지 않습니다.
 
 - [ ] 모든 활성 트랙의 앱과 SDK가 위 응답과 일치하는지 확인합니다. 전송이 추가되면 데이터 유형, 목적, 공유 대상과 암호화 응답을 다시 작성합니다.
 - [ ] 로그인·지역 제한 없이 열리는 읽기 전용 HTML 페이지를 앱 내부와 Play Console 양쪽에서 확인합니다. 지원 이메일은 kjuns1@naver.com입니다.

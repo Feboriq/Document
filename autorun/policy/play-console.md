@@ -1,6 +1,6 @@
 # AutoRun (오토런) · Google Play 신고서
 
-검토 기준은 2026년 12월 13일의 `com.feboriq.autorun` 1.0.0 (1)입니다. 제출 후보 AAB의 SHA-256은 `e609b0cf2681f26ec965ff175eeccf1d7d3400321453310434d3feddd71c684a`입니다.
+검토 기준은 2026년 12월 13일의 `com.feboriq.autorun` 0.1.0 (1)입니다. 제출 후보 AAB의 SHA-256은 `b03ddb36bbc00a9c66b6629132d951b16a7a2a495d77fb4c9075b2429281f1cc`입니다.
 
 [상세 설문 답변 및 근거](declarations.md) · [한국어 방침](privacy-policy.ko.md)
 

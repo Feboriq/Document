@@ -24,7 +24,7 @@ AutoRun keeps settings in private Android app storage and disables app backup. I
 
 ## Delete your data
 
-Removing an app from your rules removes its saved rule and request time. Other settings can remain until changed or cleared. To erase all rules, device keys, timing records and preferences, open **Android Settings → Apps → AutoRun → Storage & cache → Clear storage** or uninstall AutoRun. This does not uninstall your selected apps or unpair Bluetooth devices.
+When you uninstall a selected app and AutoRun detects this, it deletes the saved rule and request time for that app. Other settings can remain until changed or cleared. To erase all rules, device keys, timing records and preferences, open **Android Settings → Apps → AutoRun → Storage & cache → Clear storage** or uninstall AutoRun. This does not uninstall your selected apps or unpair Bluetooth devices.
 
 ## Younger users
 

@@ -20,7 +20,7 @@
 
 **심사용 영문 설명**
 
-> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select it and reconnect it. To test startup, enable the boot rule, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
+> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging, tap “저장” (Save) and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select the device, tap “저장” and reconnect it. To test startup, enable the boot rule, tap “저장”, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
 
 ## 데이터 보안
 
@@ -45,7 +45,7 @@
 
 - **후속 문항** — 전송 데이터가 없어 수집 목적, 필수·선택 수집, 임시 처리, 전송 중 암호화에 대해 별도 데이터 유형을 등록하지 않습니다. 독립 보안 검토 인증을 주장하지 않습니다.
 - **계정 생성 방법** — 앱에서 계정을 만들 수 없음. 외부 계정 로그인도 없음. 계정 삭제 웹 주소는 해당 없음.
-- **데이터 삭제** — 서버에 보유한 앱 기록이 없어 별도 서버 삭제 요청 페이지가 없습니다. 규칙 제거로 개별 설정을, 저장공간 삭제로 모든 로컬 기록을 지웁니다. 권한 철회만으로 설정이 지워지지는 않습니다.
+- **데이터 삭제** — 서버에 보유한 앱 기록이 없어 별도 서버 삭제 요청 페이지가 없습니다. 선택한 앱의 삭제를 AutoRun이 확인하면 해당 규칙을 지우며,, 저장공간 삭제로 모든 로컬 기록을 지웁니다. 권한 철회만으로 설정이 지워지지는 않습니다.
 
 ## IARC 콘텐츠 등급
 

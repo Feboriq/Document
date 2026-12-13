@@ -10,11 +10,9 @@
 
 만 12세 이하 세 구간은 선택하지 않습니다. 성인 전용 제한은 사용하지 않습니다. 기기 자동화 도구로서 미취학 아동을 겨냥한 캐릭터나 놀이를 제공하지 않습니다. 국가에 따라 13~17세도 아동에 해당할 수 있으므로 배포 지역 기준으로 가족 정책을 확인합니다. 아동 대상 광고나 소셜 기능은 없습니다.
 
-**앱 선택 전 고지 문구**
+**접근 전 고지와 동의**
 
-> AutoRun은 실행할 앱을 고를 수 있도록 이 기기에서 열 수 있는 앱 목록을 확인합니다. 선택한 앱의 패키지명과 서명 확인값을 기기에 저장하고, 조건이 맞으면 백그라운드에서 실행을 요청합니다. 목록과 규칙은 외부로 보내지 않습니다.
-
-블루투스 사용 전에는 [기본 신고서의 별도 고지](play-console.md)를 표시하고 사용자가 동의할 때만 권한을 요청합니다. 두 문구는 구현용 초안입니다.
+[화면 문구와 철회 방법](consent.md)을 확인합니다. 처음에 ‘동의하고 시작’을 눌러야 앱 목록을 읽습니다. 블루투스는 별도로 ‘동의하고 계속’을 누른 뒤 필요한 시스템 권한을 요청합니다. 앱 설정에서 동의를 철회해도 규칙은 보존됩니다.
 
 ## 앱 액세스
 
@@ -22,7 +20,7 @@
 
 **심사용 영문 설명**
 
-> No account or subscription is required. Select a launchable app, enable charging and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, grant Nearby devices access if prompted, select it and reconnect it. To test startup, enable the boot rule, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
+> No account or subscription is required. Review the app list disclosure and tap “동의하고 시작” to proceed. Select a launchable app, enable charging and connect a charger for at least three seconds. For Bluetooth, pair a device in Android first, enable the Bluetooth condition, review the disclosure, tap “동의하고 계속”, grant Nearby devices access if prompted, select it and reconnect it. To test startup, enable the boot rule, restart and unlock the device. Check launch delay and cooldown settings. Android background restrictions can prevent the selected app from opening.
 
 ## 데이터 보안
 

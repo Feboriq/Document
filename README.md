@@ -6,11 +6,11 @@
 
 | 앱 콘텐츠 항목 | 작성 자료 |
 | --- | --- |
-| 개인정보처리방침 | [공개 방침](https://feboriq.github.io/document/js-autorun) · [URL 등록 절차](common/privacy-policy.md) |
-| 타겟층 및 콘텐츠 | [대상 연령과 콘텐츠](common/target-audience.md) |
-| 데이터 보안 | [수집·공유와 삭제](common/data-safety.md) |
-| 금융 기능 | [금융 기능 유무](common/financial-features.md) |
-| 앱 수준 판매자 상태 | [앱별 선언](common/app-trader-status.md) |
+| 개인정보처리방침 | [공개 방침](https://feboriq.github.io/document/js-autorun) · [URL 등록 절차](js-autorun/privacy-policy.md) |
+| 타겟층 및 콘텐츠 | [대상 연령과 콘텐츠](js-autorun/target-audience.md) |
+| 데이터 보안 | [수집·공유와 삭제](js-autorun/data-safety.md) |
+| 금융 기능 | [금융 기능 유무](js-autorun/financial-features.md) |
+| 앱 수준 판매자 상태 | [앱별 선언](js-autorun/app-trader-status.md) |
 
 위 자료는 구버전 전용입니다. 아래 AutoRun과 패키지 및 정책 주소가 다릅니다. Play Console에서 해당 패키지를 선택하고 각 항목을 저장한 뒤 게시 개요에서 미완료 항목과 검토 상태를 확인하세요.
 

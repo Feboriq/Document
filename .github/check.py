@@ -72,7 +72,7 @@ for doc in ("common/trader-status.md", "autorun/policy/consent.md"):
 print("Validated bilingual privacy notices and submission guides for four apps.")
 
 # The legacy app has a separate package and separate Play declarations.
-legacy = root / "common"
+legacy = root / "js-autorun"
 package = "jskang.jun.js_autorun"
 for item, marker in {
     "privacy-policy": "https://feboriq.github.io/document/js-autorun",
@@ -83,14 +83,14 @@ for item, marker in {
 }.items():
     doc = legacy / f"{item}.md"
     body = doc.read_text()
-    require(f"(common/{doc.name})" in index, f"Missing link to {doc.name}")
+    require(f"(js-autorun/{doc.name})" in index, f"Missing link to {doc.name}")
     require(all(s in body for s in (package, "어플 자동실행(JS_AutoRun)", marker)), doc.name)
     require("com.feboriq.autorun" not in body, f"Wrong app in {doc.name}")
 
 pages = (root / ".github/workflows/pages.yml").read_text()
-require("install -Dm644 common/js-autorun/index.html public/js-autorun/index.html" in {line.strip() for line in pages.splitlines()},
+require("install -Dm644 js-autorun/index.html public/js-autorun/index.html" in {line.strip() for line in pages.splitlines()},
         "Unexpected JS_AutoRun public path")
-notice = (legacy / "js-autorun/index.html").read_text()
+notice = (legacy / "index.html").read_text()
 require(not re.search(r"<(script|form|iframe|input|button)|contenteditable|\son\w+=", notice, re.I), "Active content")
 source = (legacy / "privacy-policy.md").read_text().split("\n---\n")[0]
 visible = notice.split("<main>")[1].split("</main>")[0]

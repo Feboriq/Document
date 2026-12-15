@@ -2,7 +2,7 @@
 
 [한국어 개인정보처리방침](privacy-policy.ko.md)
 
-FEBORIQ · `com.feboriq.autorun` · Effective December 13, 2026
+FEBORIQ · `com.feboriq.autorun` · Effective December 16, 2026
 
 AutoRun asks Android to open apps you select, manually or when a rule matches. Rules can run in the background after startup, when charging starts or when a paired Bluetooth device connects. Android may delay or block a launch. AutoRun does not require an account.
 
@@ -29,6 +29,14 @@ When you uninstall a selected app and AutoRun detects this, it deletes the saved
 ## Younger users
 
 AutoRun is intended for people aged 13 and over. If you share a device, remember that a launch rule may open another app where other people can see it. Review your rules with a trusted adult if you need help.
+
+## Versions with optional developer support
+
+Versions without the support feature do not perform these billing checks. In versions with this feature, opening or returning to the settings screen may connect to Google Play to check product prices and unfinished purchases, even if you do not open the support dialog.
+
+The support module processes product IDs, prices, purchase status and purchase tokens. It sends tokens for approved purchases to Google Play to finish processing. Pending purchases wait for approval. Failed processing may be retried later. Google Play handles payment details. The app does not receive your card number or password. FEBORIQ does not keep a separate purchase ledger.
+
+Support is an optional one-time in-app purchase with no benefits. Minors should check with a parent or guardian before buying. Removing the app does not cancel payments or delete Google Play order history. To request a refund, use your Google Play order history or contact us below.
 
 ## Privacy questions
 

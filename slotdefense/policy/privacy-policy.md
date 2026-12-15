@@ -26,7 +26,7 @@ Removing the game does not cancel Google Play orders or erase purchase history. 
 
 ## Children and guardians
 
-You can finish the game without paying. Minors should talk to a guardian before making a purchase. Guardians can review Google Play purchase verification settings on the device.
+The game is for all ages, including children. You can finish the game without paying. Minors should talk to a guardian before making a purchase. Guardians can review Google Play purchase verification settings on the device.
 
 ## Privacy contact
 

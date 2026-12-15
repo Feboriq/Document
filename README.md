@@ -18,7 +18,9 @@
 
 ## FEBORIQ 앱
 
-앱별 `intro/index.html`은 소개 페이지입니다. Play Console의 개인정보처리방침 URL에는 **공개 방침** 주소를 사용합니다. `policy/` 아래에 한국어와 영어 원문, 공개 HTML, 신고 자료를 모았습니다.
+앱별 정책 문서를 작성하거나 갱신할 때는 앱 콘셉트에 맞는 소개 페이지도 함께 만들고 검토합니다. 소개는 `intro/index.html`, 개인정보처리방침은 `policy/index.html`에 각각 읽기 전용 HTML 한 파일로 작성합니다. 소개에서 방침으로 연결하고 아래 표와 Pages 배포 목록에 두 페이지를 등록합니다.
+
+Play Console의 개인정보처리방침 URL에는 **공개 방침** 주소를 사용합니다. `policy/` 아래에 한국어와 영어 원문, 공개 HTML, 신고 자료를 모았습니다.
 
 | 앱 | 소개 | 공개 방침 | 원문 | 콘솔 입력 | 상세 설문 | 이용약관 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,9 +28,9 @@
 | 5mok · 오목 | [소개](https://feboriq.github.io/Document/fivemok/intro/) | [공개 방침](https://feboriq.github.io/Document/fivemok/policy/) | [한국어](fivemok/policy/privacy-policy.ko.md) · [English](fivemok/policy/privacy-policy.md) | [신고서](fivemok/policy/play-console.md) | [답변 및 근거](fivemok/policy/declarations.md) | [초안](fivemok/policy/terms-draft.md) |
 | 장기 | [소개](https://feboriq.github.io/Document/janggi/intro/) | [공개 방침](https://feboriq.github.io/Document/janggi/policy/) | [한국어](janggi/policy/privacy-policy.ko.md) · [English](janggi/policy/privacy-policy.md) | [신고서](janggi/policy/play-console.md) | [답변 및 근거](janggi/policy/declarations.md) | [초안](janggi/policy/terms-draft.md) |
 | AutoRun | [소개](https://feboriq.github.io/Document/autorun/intro/) | [공개 방침](https://feboriq.github.io/Document/autorun/policy/) | [한국어](autorun/policy/privacy-policy.ko.md) · [English](autorun/policy/privacy-policy.md) | [신고서](autorun/policy/play-console.md) | [답변 및 근거](autorun/policy/declarations.md) | [초안](autorun/policy/terms-draft.md) |
-| 텍스트 전선 2013 | — | [HTML 원본](slotdefense/policy/index.html) | [한국어](slotdefense/policy/privacy-policy.ko.md) · [English](slotdefense/policy/privacy-policy.md) | [신고서](slotdefense/policy/play-console.md) | [답변 및 근거](slotdefense/policy/declarations.md) | [초안](slotdefense/policy/terms-draft.md) |
+| 텍스트 전선 2013 | [소개](https://feboriq.github.io/document/slotdefense/intro/) | [공개 방침](https://feboriq.github.io/document/slotdefense/policy/) | [한국어](slotdefense/policy/privacy-policy.ko.md) · [English](slotdefense/policy/privacy-policy.md) | [신고서](slotdefense/policy/play-console.md) | [답변 및 근거](slotdefense/policy/declarations.md) | [초안](slotdefense/policy/terms-draft.md) |
 
-**텍스트 전선 2013**은 선택형 Google Play 후원이 포함된 개발판입니다. 서명 후보와 데이터 보안 최종 응답을 확인하기 전에는 신고서를 그대로 제출하지 마세요. 방침 URL은 Pages 배포 후 사용합니다.
+**텍스트 전선 2013**은 선택형 Google Play 후원이 포함된 개발판입니다. 서명 후보와 데이터 보안 최종 응답을 확인하기 전에는 신고서를 그대로 제출하지 마세요.
 
 [개발자 계정 거래자 신고](common/trader-status.md) · [AutoRun 접근 고지와 동의](autorun/policy/consent.md)
 

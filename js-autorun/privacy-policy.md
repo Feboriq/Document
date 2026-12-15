@@ -28,10 +28,10 @@ jskang.jun.js_autorun · 2026년 12월 16일 시행
 
 ## Play Console 등록 안내
 
-[공개 개인정보처리방침](https://feboriq.github.io/document/common/js-autorun/) 주소를 **앱 콘텐츠 → 개인정보처리방침**에 입력합니다.
+[공개 개인정보처리방침](https://feboriq.github.io/document/js-autorun) 주소를 **앱 콘텐츠 → 개인정보처리방침**에 입력합니다.
 
 ```text
-https://feboriq.github.io/document/common/js-autorun/
+https://feboriq.github.io/document/js-autorun
 ```
 
 로그인 없이 방침이 열리는지, 구버전 앱 안에도 방침 링크 또는 본문이 있는지 확인합니다. 공개 페이지에는 위 방침 본문만 표시합니다. 기존 배포본의 앱 내부 표시 여부는 별도로 확인해야 합니다.

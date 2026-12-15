@@ -22,6 +22,16 @@ if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
     pr = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())["pull_request"]
     require(pr["user"]["login"] == policy["prAuthorLogin"], "Unexpected PR author")
 
+# GitHub Pages paths are case-sensitive, even on a case-insensitive checkout.
+pages_path = re.compile(r"feboriq\.github\.io/(document)(?=/|[?#)|\s]|$)", re.I)
+for pattern in ("*.md", "*.html"):
+    for source in root.rglob(pattern):
+        if ".git" in source.relative_to(root).parts:
+            continue
+        require(source.resolve() == source, f"Unexpected link at {source}")
+        for match in pages_path.finditer(source.read_text(encoding="utf-8")):
+            require(match[1] == "document", f"Use lowercase /document/ in {source}")
+
 index = (root / "README.md").read_text()
 pages = (root / ".github/workflows/pages.yml").read_text()
 apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
@@ -30,8 +40,8 @@ for app in sorted(apps):
         file = root / app / section / "index.html"
         require(file.resolve() == file and file.is_file(), str(file))
         page = file.read_text()
-        require(any(f"](https://feboriq.github.io/{repo}/{app}/{section}/)" in index
-                    for repo in ("Document", "document")), f"Missing public link for {file}")
+        require(f"](https://feboriq.github.io/document/{app}/{section}/)" in index,
+                f"Missing public link for {file}")
         require(not re.search(r"<(script|form|iframe|button|input|textarea)|contenteditable|\son\w+=", page, re.I), str(file))
         if section == "intro":
             require('href="../policy/index.html"' in page, str(file))
@@ -57,7 +67,7 @@ for app in ("chess", "fivemok", "janggi", "autorun"):
                             "데이터 보안", "(play-console.md)", f"**선택** — {ages}."],
         "play-console.md": ["데이터 보안", "광고", "앱 액세스", "대상 연령", "콘텐츠 등급",
                             f"| 대상 연령 및 콘텐츠 | {ages} 선택.", "(declarations.md)",
-                            f"https://feboriq.github.io/Document/{app}/policy/",
+                            f"https://feboriq.github.io/document/{app}/policy/",
                             "금융", "건강", "개인정보처리방침", "(privacy-policy.md)"],
     }.items():
         path = f"{app}/policy/{filename}"

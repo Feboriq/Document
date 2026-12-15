@@ -6,7 +6,7 @@
 
 **개인정보처리방침 URL**
 
-https://feboriq.github.io/Document/janggi/policy/
+https://feboriq.github.io/document/janggi/policy/
 
 ## 앱 콘텐츠
 

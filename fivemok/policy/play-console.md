@@ -6,7 +6,7 @@
 
 **개인정보처리방침 URL**
 
-https://feboriq.github.io/Document/fivemok/policy/
+https://feboriq.github.io/document/fivemok/policy/
 
 ## 앱 콘텐츠
 

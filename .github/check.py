@@ -1,5 +1,6 @@
 """Check the public notices and Play Console worksheets without network access."""
 import json
+import runpy
 import os
 import re
 import html
@@ -35,7 +36,19 @@ for pattern in ("*.md", "*.html"):
 index = (root / "README.md").read_text()
 pages = (root / ".github/workflows/pages.yml").read_text()
 apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
+terms = runpy.run_path(str(root / ".github/terms.py"))
+require(apps == set(terms["THEMES"]), "Check the app list for terms")
+trader = (root / "common/trader-status.md").read_text()
 for app in sorted(apps):
+    md = root / app / "policy/terms.md"
+    public = root / app / "policy/terms/index.html"
+    url = f"https://feboriq.github.io/document/{app}/policy/terms/"
+    require(not (md.parent / "terms-draft.md").exists(), f"Obsolete draft in {app}")
+    require(md.resolve() == md and public.resolve() == public, f"Unexpected terms path in {app}")
+    require(public.read_bytes() == terms["render"](app, md.read_text()).encode(), f"Run python3 -I .github/terms.py for {app}")
+    require(f"({app}/policy/terms.md)" in index, f"Check terms source link for {app}")
+    for source in (index, trader, (md.parent / "play-console.md").read_text(), (root / app / "intro/index.html").read_text()):
+        require(url in source and "terms-draft.md" not in source, f"Check terms links for {app}")
     for section in ("policy", "intro"):
         file = root / app / section / "index.html"
         require(file.resolve() == file and file.is_file(), str(file))
@@ -50,15 +63,14 @@ for app in sorted(apps):
 # Publication stays opt-in. A new policy folder must also be listed in Pages.
 published = re.search(r"(?m)^ +for app in ([a-z0-9_ -]+); do$", pages)
 require(published and set(published[1].split()) == apps, "Check the Pages app list against */policy")
-require("for section in intro policy; do" in pages, "Publish both intro and policy")
-print(f"Validated intro and policy pages for {len(apps)} apps.")
+require("for section in intro policy policy/terms; do" in pages, "Publish intro, policy and terms")
+print(f"Validated intro, policy and terms pages for {len(apps)} apps.")
 
 for app in ("chess", "fivemok", "janggi", "autorun"):
     ages = "13~15세, 16~17세, 만 18세 이상"
     if app != "autorun":
         ages = "만 5세 이하, 6~8세, 9~12세, " + ages
     for filename, terms in {
-        "terms-draft.md": ["효력 미발생", "(../../common/trader-status.md)"],
         "privacy-policy.md": ["Privacy Policy", "FEBORIQ", "kjuns1@naver.com", "Delete", "Android",
                               "(privacy-policy.ko.md)"],
         "privacy-policy.ko.md": ["개인정보처리방침", "FEBORIQ", "kjuns1@naver.com", "삭제",
@@ -125,8 +137,7 @@ game = root / "slotdefense/policy"
 for name, terms in {
     "privacy-policy.ko.md": ["개인정보처리방침", "구매 토큰", "급수", "삭제", "kjuns1@naver.com"],
     "privacy-policy.md": ["Privacy Policy", "purchase tokens", "rank", "deletion", "kjuns1@naver.com"],
-    "terms-draft.md": ["효력 미발생", "일회성", "../../common/trader-status.md"],
-    "play-console.md": ["데이터 보안", "판매자", "금융", "대상 연령", "인앱 구매", "건강", "앱 액세스"],
+    "play-console.md": ["아동을 포함한 전 연령", "데이터 보안", "판매자", "금융", "대상 연령", "인앱 구매", "건강", "앱 액세스"],
     "declarations.md": ["IARC", "가족 정책", "구매 내역", "금융", "판매자", "심사용 영문 설명"],
 }.items():
     f = game / name

@@ -22,7 +22,7 @@ jobs:
           mkdir public
           install -Dm644 js-autorun/index.html public/js-autorun/index.html
           for app in chess fivemok janggi autorun slotdefense; do
-            for section in intro policy; do
+            for section in intro policy policy/terms; do
               install -Dm644 "$app/$section/index.html" "public/$app/$section/index.html"
             done
           done

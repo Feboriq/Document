@@ -1,5 +1,23 @@
 # FEBORIQ · Android 앱
 
+## 기존 앱의 Play Console 선언
+
+**어플 자동실행(JS_AutoRun)** · `jskang.jun.js_autorun`
+
+| 앱 콘텐츠 항목 | 작성 자료 |
+| --- | --- |
+| 개인정보처리방침 | [방침과 URL 등록 절차](common/privacy-policy.md) |
+| 타겟층 및 콘텐츠 | [대상 연령과 콘텐츠](common/target-audience.md) |
+| 데이터 보안 | [수집·공유와 삭제](common/data-safety.md) |
+| 금융 기능 | [금융 기능 유무](common/financial-features.md) |
+| 앱 수준 판매자 상태 | [앱별 선언](common/app-trader-status.md) |
+
+위 자료는 구버전 전용입니다. 아래 AutoRun과 패키지 및 정책 주소가 다릅니다. Play Console에서 해당 패키지를 선택하고 각 항목을 저장한 뒤 게시 개요에서 미완료 항목과 검토 상태를 확인하세요.
+
+**삭제 전 확인**  [Google의 직접 삭제 요건](https://support.google.com/googleplay/android-developer/answer/9023647?hl=ko)에 따라 계정 소유자는 게시 취소, 검토 중인 변경사항 해소, 활성 설치 기기 1,000대 미만, 거부·차단·정지 여부를 확인합니다. 설치 이력이 있는 수익 창출 앱은 지원팀에 문의합니다. 삭제 확인에는 패키지 이름과 개발자 계정 등록 거래 ID가 필요합니다. 선언 완료만으로 삭제 가능 여부가 결정되지는 않습니다.
+
+## FEBORIQ 앱
+
 앱별 `intro/index.html`은 소개 페이지입니다. Play Console의 개인정보처리방침 URL에는 **공개 방침** 주소를 사용합니다. `policy/` 아래에 한국어와 영어 원문, 공개 HTML, 신고 자료를 모았습니다.
 
 | 앱 | 소개 | 공개 방침 | 원문 | 콘솔 입력 | 상세 설문 | 이용약관 |
@@ -11,6 +29,6 @@
 
 [개발자 계정 거래자 신고](common/trader-status.md) · [AutoRun 접근 고지와 동의](autorun/policy/consent.md)
 
-신고서와 약관 초안은 검토용입니다. GitHub Pages에는 각 앱의 소개와 방침 HTML만 게시합니다. 제출 전 활성 트랙 전체와 SDK, 파일 해시, 배포 국가를 대조하고 로그아웃 상태에서 주소를 확인하세요. 세 게임은 전 연령, AutoRun은 만 13세 이상을 대상으로 합니다. 실제 콘텐츠 등급은 IARC 설문 결과를 따릅니다.
+신고서와 약관 초안은 검토용입니다. GitHub Pages에는 공개용 소개와 방침 HTML만 게시합니다. 제출 전 활성 트랙 전체와 SDK, 파일 해시, 배포 국가를 대조하고 로그아웃 상태에서 주소를 확인하세요. 세 게임은 전 연령, AutoRun은 만 13세 이상을 대상으로 합니다. 실제 콘텐츠 등급은 IARC 설문 결과를 따릅니다.
 
 [Google Play 사용자 데이터 정책](https://support.google.com/googleplay/android-developer/answer/10144311) · [데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469)

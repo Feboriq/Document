@@ -6,7 +6,7 @@
 
 | 앱 콘텐츠 항목 | 작성 자료 |
 | --- | --- |
-| 개인정보처리방침 | [방침과 URL 등록 절차](common/privacy-policy.md) |
+| 개인정보처리방침 | [공개 방침](https://feboriq.github.io/document/js-autorun) · [URL 등록 절차](common/privacy-policy.md) |
 | 타겟층 및 콘텐츠 | [대상 연령과 콘텐츠](common/target-audience.md) |
 | 데이터 보안 | [수집·공유와 삭제](common/data-safety.md) |
 | 금융 기능 | [금융 기능 유무](common/financial-features.md) |

@@ -75,7 +75,7 @@ print("Validated bilingual privacy notices and submission guides for four apps."
 legacy = root / "common"
 package = "jskang.jun.js_autorun"
 for item, marker in {
-    "privacy-policy": "https://feboriq.github.io/document/common/js-autorun/",
+    "privacy-policy": "https://feboriq.github.io/document/js-autorun",
     "target-audience": "만 5세 이하, 6~8세, 9~12세, 13~15세, 16~17세, 만 18세 이상",
     "data-safety": "수집하거나 공유하나요? | **아니요**",
     "financial-features": "앱에서 금융 기능을 제공하지 않음",
@@ -87,6 +87,9 @@ for item, marker in {
     require(all(s in body for s in (package, "어플 자동실행(JS_AutoRun)", marker)), doc.name)
     require("com.feboriq.autorun" not in body, f"Wrong app in {doc.name}")
 
+pages = (root / ".github/workflows/pages.yml").read_text()
+require("install -Dm644 common/js-autorun/index.html public/js-autorun/index.html" in {line.strip() for line in pages.splitlines()},
+        "Unexpected JS_AutoRun public path")
 notice = (legacy / "js-autorun/index.html").read_text()
 require(not re.search(r"<(script|form|iframe|input|button)|contenteditable|\son\w+=", notice, re.I), "Active content")
 source = (legacy / "privacy-policy.md").read_text().split("\n---\n")[0]

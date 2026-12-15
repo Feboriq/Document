@@ -20,7 +20,7 @@ jobs:
       - name: Package public HTML only
         run: |
           mkdir public
-          install -Dm644 common/js-autorun/index.html public/common/js-autorun/index.html
+          install -Dm644 common/js-autorun/index.html public/js-autorun/index.html
           for app in chess fivemok janggi autorun; do
             for section in intro policy; do
               install -Dm644 "$app/$section/index.html" "public/$app/$section/index.html"

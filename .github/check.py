@@ -97,3 +97,30 @@ visible = notice.split("<main>")[1].split("</main>")[0]
 require(html.unescape(re.sub("<[^>]*>", "", visible)).split() ==
         re.sub(r"^#+ ", "", source, flags=re.M).split(), "JS_AutoRun notice differs from source")
 print("Validated five JS_AutoRun declarations and the public notice.")
+
+# Text Front has a billing module and no signed production candidate yet.
+game = root / "slotdefense/policy"
+for name, terms in {
+    "privacy-policy.ko.md": ["개인정보처리방침", "구매 토큰", "급수", "삭제", "kjuns1@naver.com"],
+    "privacy-policy.md": ["Privacy Policy", "purchase tokens", "rank", "deletion", "kjuns1@naver.com"],
+    "terms-draft.md": ["효력 미발생", "일회성", "../../common/trader-status.md"],
+    "play-console.md": ["데이터 보안", "판매자", "금융", "대상 연령", "인앱 구매", "건강", "앱 액세스"],
+    "declarations.md": ["IARC", "가족 정책", "구매 내역", "금융", "판매자", "심사용 영문 설명"],
+}.items():
+    f = game / name
+    body = f.read_text()
+    require(f.resolve() == f and f"(slotdefense/policy/{name})" in index, f"Check link to {name}")
+    for term in ["com.feboriq.slotdefense", "Google Play", *terms]:
+        require(term in body, f"{name} missing {term}")
+    if name == "play-console.md":
+        require(re.search(r"SHA-256은 `(검증 대기|[a-f0-9]{64})`", body), "Check slotdefense candidate")
+        require("https://feboriq.github.io/document/slotdefense/policy/" in body, "Check policy URL")
+notice = (game / "index.html").read_text()
+require(not re.search(r"<(script|form|iframe|input|button)|contenteditable|\son\w+=", notice, re.I), "Active content")
+for lang, suffix in (("ko", ".ko"), ("en", "")):
+    md = (game / f"privacy-policy{suffix}.md").read_text()
+    md = re.sub(r"(?m)^\[.*?\]\(privacy-policy.*?\)$|^#+ ", "", md)
+    md = re.sub(r"\[(.*?)\]\(mailto:.*?\)", r"\1", md).replace("`", "")
+    block = notice.split(f'<article id="{lang}"')[1].split("</header>")[1].split("</article>")[0]
+    require(html.unescape(re.sub("<[^>]*>", "", block)).split() == md.split(), f"slotdefense {lang} drift")
+print("Validated slotdefense policy notices and billing disclosures.")

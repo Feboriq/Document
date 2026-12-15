@@ -23,6 +23,26 @@ if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
     require(pr["user"]["login"] == policy["prAuthorLogin"], "Unexpected PR author")
 
 index = (root / "README.md").read_text()
+pages = (root / ".github/workflows/pages.yml").read_text()
+apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
+for app in sorted(apps):
+    for section in ("policy", "intro"):
+        file = root / app / section / "index.html"
+        require(file.resolve() == file and file.is_file(), str(file))
+        page = file.read_text()
+        require(any(f"](https://feboriq.github.io/{repo}/{app}/{section}/)" in index
+                    for repo in ("Document", "document")), f"Missing public link for {file}")
+        require(not re.search(r"<(script|form|iframe|button|input|textarea)|contenteditable|\son\w+=", page, re.I), str(file))
+        if section == "intro":
+            require('href="../policy/index.html"' in page, str(file))
+            require("<h1" in page and "<title>" in page, f"Missing intro title for {app}")
+
+# Publication stays opt-in. A new policy folder must also be listed in Pages.
+published = re.search(r"(?m)^ +for app in ([a-z0-9_ -]+); do$", pages)
+require(published and set(published[1].split()) == apps, "Check the Pages app list against */policy")
+require("for section in intro policy; do" in pages, "Publish both intro and policy")
+print(f"Validated intro and policy pages for {len(apps)} apps.")
+
 for app in ("chess", "fivemok", "janggi", "autorun"):
     ages = "13~15세, 16~17세, 만 18세 이상"
     if app != "autorun":
@@ -50,23 +70,16 @@ for app in ("chess", "fivemok", "janggi", "autorun"):
             require(other == app or f"com.feboriq.{other}" not in body, f"Wrong package in {path}")
         if filename == "play-console.md":
             require(re.search(r"SHA-256은 \x60[0-9a-f]{64}\x60", body), path)
-    for section in ("policy", "intro"):
-        file = root / app / section / "index.html"
-        require(file.resolve() == file and file.is_file(), str(file))
-        page = file.read_text()
-        require(f"https://feboriq.github.io/Document/{app}/{section}/" in index, str(file))
-        require(not re.search(r"<(script|form|iframe|button|input|textarea)|contenteditable|\son\w+=", page, re.I), str(file))
-        if section == "intro":
-            require('href="../policy/index.html"' in page, str(file))
-            continue
-        for lang, suffix in (("ko", ".ko"), ("en", "")):
-            md = (file.parent / f"privacy-policy{suffix}.md").read_text()
-            md = re.sub(r"(?m)^\[.*?\]\(privacy-policy.*?\)$|^\| --- .*?$|^(?:#+ |\d+\. |- )", "", md)
-            md = re.sub(r"\[(.*?)\]\(mailto:.*?\)", r"\1", md)
-            md = md.replace("**", "").replace(chr(96), "").replace("|", "")
-            block = page.split(f'<article id="{lang}"')[1].split("</header>")[1].split("</article>")[0]
-            plain = html.unescape(re.sub("<[^>]*>", "", block))
-            require("".join(plain.split()) == "".join(md.split()), f"{file} differs from {lang} source")
+    file = root / app / "policy/index.html"
+    page = file.read_text()
+    for lang, suffix in (("ko", ".ko"), ("en", "")):
+        md = (file.parent / f"privacy-policy{suffix}.md").read_text()
+        md = re.sub(r"(?m)^\[.*?\]\(privacy-policy.*?\)$|^\| --- .*?$|^(?:#+ |\d+\. |- )", "", md)
+        md = re.sub(r"\[(.*?)\]\(mailto:.*?\)", r"\1", md)
+        md = md.replace("**", "").replace(chr(96), "").replace("|", "")
+        block = page.split(f'<article id="{lang}"')[1].split("</header>")[1].split("</article>")[0]
+        plain = html.unescape(re.sub("<[^>]*>", "", block))
+        require("".join(plain.split()) == "".join(md.split()), f"{file} differs from {lang} source")
 for doc in ("common/trader-status.md", "autorun/policy/consent.md"):
     require(doc in index and (root / doc).is_file(), doc)
 print("Validated bilingual privacy notices and submission guides for four apps.")
@@ -87,7 +100,6 @@ for item, marker in {
     require(all(s in body for s in (package, "어플 자동실행(JS_AutoRun)", marker)), doc.name)
     require("com.feboriq.autorun" not in body, f"Wrong app in {doc.name}")
 
-pages = (root / ".github/workflows/pages.yml").read_text()
 require("install -Dm644 js-autorun/index.html public/js-autorun/index.html" in {line.strip() for line in pages.splitlines()},
         "Unexpected JS_AutoRun public path")
 notice = (legacy / "index.html").read_text()

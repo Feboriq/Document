@@ -37,9 +37,15 @@ index = (root / "README.md").read_text()
 pages = (root / ".github/workflows/pages.yml").read_text()
 apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
 terms = runpy.run_path(str(root / ".github/terms.py"))
+icons = runpy.run_path(str(root / ".github/icons.py"))
 require(apps == set(terms["THEMES"]), "Check the app list for terms")
 trader = (root / "common/trader-status.md").read_text()
 for app in sorted(apps):
+    require(f'src="{app}/icon.png"' in index, f"Check README icon for {app}")
+    for section in ("intro", "policy", "policy/terms"):
+        page = root / app / section / "index.html"
+        require(page.resolve() == page, f"Unexpected path for {page}")
+        icons["check"](app, page.read_text(), 2 if section == "policy" and app != "slotdefense" else 1)
     md = root / app / "policy/terms.md"
     public = root / app / "policy/terms/index.html"
     url = f"https://feboriq.github.io/document/{app}/policy/terms/"

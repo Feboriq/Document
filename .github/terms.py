@@ -2,6 +2,9 @@
 from html import escape
 from pathlib import Path
 import re
+import runpy
+
+embed = runpy.run_path(str(Path(__file__).with_name("icons.py")))["embed"]
 
 THEMES = {
     "chess": ("체스", "#244c4b", "#edf5f0"),
@@ -52,7 +55,7 @@ def render(app, text):
             body.append(f"<p>{inline(block)}</p>")
     if len(nav) < 7:
         raise ValueError("Missing terms sections")
-    return f"""<!doctype html>
+    return embed(app, f"""<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -67,7 +70,9 @@ a{{color:var(--ink);text-underline-offset:.24em}}
 a:focus-visible{{outline:3px solid currentColor;outline-offset:3px}}
 header,footer{{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.7rem;font-weight:650;color:var(--ink)}}
 header{{border-top:5px solid;padding-top:1rem}}
-header b{{letter-spacing:.16em}}
+header b{{letter-spacing:.16em;display:flex;align-items:center;gap:.65rem}}
+header img{{border-radius:22%}}
+header{{align-items:center}}
 h1,h2{{line-height:1.35;letter-spacing:-.035em;text-wrap:balance}}
 h1{{font-size:clamp(2rem,5vw,3rem);margin:2.6rem 0 .5rem}}
 small{{color:#515769;font-size:.93rem}}
@@ -81,7 +86,7 @@ footer{{padding-top:1.4rem;border-top:1px solid var(--ink);margin-top:2.5rem}}
 </style>
 </head>
 <body><main id="top">
-<header><b>FEBORIQ</b><a href="{BASE}{app}/intro/">{name} 소개</a></header>
+<header><b><img width="40" height="40" alt="" src="">FEBORIQ</b><a href="{BASE}{app}/intro/">{name} 소개</a></header>
 <h1>{title}</h1>
 <small>{escape(meta)}</small>
 <aside>{inline(summary)}</aside>
@@ -90,7 +95,7 @@ footer{{padding-top:1.4rem;border-top:1px solid var(--ink);margin-top:2.5rem}}
 <footer><a href="{privacy}">개인정보처리방침</a><a href="#top">처음으로 ↑</a></footer>
 </main></body>
 </html>
-"""
+""")
 
 
 if __name__ == "__main__":

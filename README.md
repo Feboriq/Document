@@ -1,5 +1,7 @@
 # FEBORIQ · Android 앱
 
+<img src="common/feboriq.png" width="54" height="54" alt=""> 제작사 **FEBORIQ**
+
 ## 기존 앱의 Play Console 선언
 
 **어플 자동실행(JS_AutoRun)** · `jskang.jun.js_autorun`
@@ -34,7 +36,7 @@ Play Console의 개인정보처리방침 URL에는 **공개 방침** 주소를 �
 
 [개발자 계정 거래자 신고](common/trader-status.md) · [AutoRun 접근 고지와 동의](autorun/policy/consent.md)
 
-공개 약관은 각 앱의 `policy/terms.md`에서 관리합니다. 수정 후 `python3 -I .github/terms.py`로 공개 HTML을 갱신하고 `python3 -I .github/check.py`로 원문과 대조합니다. 앱 로고 변경 시 각 앱의 `play/icon-512.png`를 이 저장소의 `<앱>/icon.png`에 복사하고 `python3 -I .github/icons.py`로 소개·방침·약관의 머리글과 탭 아이콘을 갱신합니다. Pages에는 소개·방침·약관 HTML과 구버전 JS_AutoRun의 방침만 게시합니다.
+공개 약관은 각 앱의 `policy/terms.md`에서 관리합니다. 수정 후 `python3 -I .github/terms.py`로 공개 HTML을 갱신하고 `python3 -I .github/check.py`로 원문과 대조합니다. 앱 로고 변경 시 각 앱의 `play/icon-512.png`를 이 저장소의 `<앱>/icon.png`에 복사하고 `python3 -I .github/icons.py`로 소개·방침·약관의 머리글과 탭 아이콘을 갱신합니다. 하단 제작사 표시는 별도 원본 `common/feboriq.png`를 사용합니다. Pages에는 소개·방침·약관 HTML과 구버전 JS_AutoRun의 방침만 게시합니다.
 
 신고서와 상세 설문은 제출 준비 자료입니다. 체스·오목·장기·AutoRun의 12월 13일 후보는 후원 기능이 없는 버전입니다. 후원 포함 개발판에는 그 후보의 결제 및 데이터 보안 답변을 그대로 사용하지 마세요. 제출 전 활성 트랙 전체와 SDK, 파일 해시, 배포 국가를 대조하고 로그아웃 상태에서 주소를 확인하세요. 체스·오목·장기·텍스트 전선 2013은 아동을 포함한 전 연령, AutoRun은 만 13세 이상을 대상으로 합니다. 실제 콘텐츠 등급은 IARC 설문 결과를 따릅니다.
 

@@ -42,6 +42,12 @@ require(apps == set(terms["THEMES"]), "Check the app list for terms")
 trader = (root / "common/trader-status.md").read_text()
 for app in sorted(apps):
     require(f'src="{app}/icon.png"' in index, f"Check README icon for {app}")
+    # In the Android workspace, compare against the source as well as the embedded copies.
+    play_icon = root.parent / "apps" / app / "play/icon-512.png"
+    if play_icon.is_file():
+        require(play_icon.resolve() == play_icon and (root / app / "icon.png").resolve() == root / app / "icon.png"
+                and play_icon.read_bytes() == (root / app / "icon.png").read_bytes(),
+                f"Refresh {app}/icon.png from the current Play icon and rerun .github/icons.py")
     for section in ("intro", "policy", "policy/terms"):
         page = root / app / section / "index.html"
         require(page.resolve() == page, f"Unexpected path for {page}")

@@ -13,6 +13,8 @@ THEMES = {
     "autorun": ("AutoRun", "#1554a0", "#edf5ff"),
     "slotdefense": ("텍스트 전선 2013", "#61328a", "#f6f0ff"),
 }
+for item in runpy.run_path(str(Path(__file__).with_name("catalog.py")))["catalog"]():
+    THEMES.setdefault(item["id"], (item["title"], "#08295b", "#edf2f8"))
 BASE = "https://feboriq.github.io/document/"
 EMAIL = "kjuns1@naver.com"
 REFUND = "https://support.google.com/googleplay/answer/2479637?hl=ko"

@@ -1,8 +1,12 @@
 # FEBORIQ · Android 앱
 
-<img src="common/feboriq.png" width="54" height="54" alt=""> 제작사 **FEBORIQ** · [페보리큐 공식 홈페이지](https://feboriq.github.io/document/)
+<img src="common/feboriq.png" width="54" height="54" alt=""> 제작사 **FEBORIQ** · [페보리큐 공식 홈페이지](https://feboriq.github.io/) · [전체 앱](https://feboriq.github.io/apps/) · [문서 목록](https://feboriq.github.io/document/)
 
-페보리큐는 안드로이드용 보드게임 3종(체스, 5mok 오목, 장기), 전략 게임 텍스트 전선 2013, 앱 자동 실행 도구 AutoRun을 개발했습니다.
+## 앱 목록 자동 반영
+
+등록 하네스가 준비한 `<app>/card.json`을 해당 앱의 아이콘·소개·정책 자료와 함께 검토해 PR에 포함합니다. 공개용 제목, 분류(game 또는 utility), 표시 분류, 설명, 대표 순서(0 제외, 1~3 각각 한 개), 배지(빈 문자열, new, updated), 출시 확인 후에만 play에 패키지명(기본 null)을 사용합니다. 새 앱의 약관 기본 테마는 자동으로 제공됩니다. 문서 원본, README의 공개 링크와 공통 신고 자료 검토는 계속 필요합니다.
+
+`python3 -I .github/check.py`로 검사합니다. main에서 Pages가 승인된 카드로 [apps.json](https://feboriq.github.io/document/apps.json)과 문서 목록을 생성합니다. 등록 패키지나 프로필 원본을 공개하지 마세요.
 
 ## 기존 앱의 Play Console 선언
 

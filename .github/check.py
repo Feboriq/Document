@@ -36,16 +36,20 @@ for pattern in ("*.md", "*.html"):
 index = (root / "README.md").read_text()
 pages = (root / ".github/workflows/pages.yml").read_text()
 apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
-home = (root / "index.html").read_text()
+builder = runpy.run_path(str(root / ".github/catalog.py"))
+cards = builder["catalog"]()
+require({c["id"] for c in cards} == apps, "Every published policy requires a reviewed card and vice versa")
+home = builder["directory"](cards)
+runpy.run_path(str(root / ".github/test_catalog.py"))["test"]()
 require("(https://feboriq.github.io/document/)" in index, "Missing brand homepage")
-require("for file in index.html common/flame.png common/feboriq.png; do" in pages
+require("for file in common/flame.png common/feboriq.png; do" in pages
         and 'install -Dm644 "$app/icon.png" "public/$app/icon.png"' in pages, "Check home assets in Pages")
 require("페보리큐" in home and "mailto:kjuns1@naver.com" in home, "Check brand and contact")
 require(not re.search(r"<(script|iframe|form)|\son\w+=", home, re.I), "Keep the homepage static")
 for target in re.findall(r'(?:href|src)="([^"]+)"', home):
     if target.startswith("#"):
         require(f'id="{target[1:]}"' in home, f"Missing section {target}")
-    elif not target.startswith("mailto:"):
+    elif target not in ("https://feboriq.github.io/", "https://feboriq.github.io/apps/", "https://feboriq.github.io/#story") and not target.startswith("mailto:"):
         dest = root / target
         if target.endswith("/"):
             dest = dest / "index.html"
@@ -90,9 +94,8 @@ for app in sorted(apps):
             require('href="../policy/index.html"' in page, str(file))
             require("<h1" in page and "<title>" in page, f"Missing intro title for {app}")
 
-# Publication stays opt-in. A new policy folder must also be listed in Pages.
-published = re.search(r"(?m)^ +for app in ([a-z0-9_ -]+); do$", pages)
-require(published and set(published[1].split()) == apps, "Check the Pages app list against */policy")
+require("python3 -I .github/catalog.py > approved-apps.txt" in pages
+        and "done < approved-apps.txt" in pages, "Use reviewed catalog for publication")
 require("for section in intro policy policy/terms; do" in pages, "Publish intro, policy and terms")
 print(f"Validated intro, policy and terms pages for {len(apps)} apps.")
 

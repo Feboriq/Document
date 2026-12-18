@@ -20,16 +20,17 @@ jobs:
       - name: Package public pages and brand assets
         run: |
           mkdir public
-          for file in index.html common/flame.png common/feboriq.png; do
+          for file in common/flame.png common/feboriq.png; do
             install -Dm644 "$file" "public/$file"
           done
           install -Dm644 js-autorun/index.html public/js-autorun/index.html
-          for app in chess fivemok janggi autorun slotdefense; do
+          python3 -I .github/catalog.py > approved-apps.txt
+          while read -r app; do
             install -Dm644 "$app/icon.png" "public/$app/icon.png"
             for section in intro policy policy/terms; do
               install -Dm644 "$app/$section/index.html" "public/$app/$section/index.html"
             done
-          done
+          done < approved-apps.txt
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
         with:
           path: public

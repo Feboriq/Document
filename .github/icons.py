@@ -1,5 +1,6 @@
 """Embed the app's Play PNG in standalone HTML, leaving gameplay images intact."""
 import base64
+from html import escape
 from pathlib import Path
 import re
 import runpy
@@ -21,6 +22,8 @@ def icon(app):
 
 NAMES = {"chess": "체스", "janggi": "장기", "fivemok": "5mok", "autorun": "AutoRun",
          "slotdefense": "텍스트 전선 2013"}
+for item in runpy.run_path(str(ROOT / ".github/catalog.py"))["catalog"]():
+    NAMES.setdefault(item["id"], escape(item["title"]))
 CREDIT = re.compile(r'<!-- maker -->.*?<!-- /maker -->', re.S)
 
 

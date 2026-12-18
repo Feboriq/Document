@@ -2,6 +2,8 @@
 
 <img src="common/feboriq.png" width="54" height="54" alt=""> 제작사 **FEBORIQ** · [페보리큐 공식 홈페이지](https://feboriq.github.io/document/)
 
+페보리큐는 안드로이드용 보드게임 3종(체스, 5mok 오목, 장기), 전략 게임 텍스트 전선 2013, 앱 자동 실행 도구 AutoRun을 개발했습니다.
+
 ## 기존 앱의 Play Console 선언
 
 **어플 자동실행(JS_AutoRun)** · `jskang.jun.js_autorun`

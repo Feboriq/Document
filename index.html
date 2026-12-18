@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="페보리큐는 보드게임부터 일상의 작은 도구까지, 좋아하는 것들을 Android 앱으로 만듭니다. 다섯 앱과 FEBORIQ 이름에 담긴 이야기를 만나보세요.">
+<meta name="description" content="페보리큐(FEBORIQ)는 안드로이드 게임과 생활 도구를 개발합니다. 체스, 5mok 오목, 장기, 텍스트 전선 2013, AutoRun을 소개합니다.">
 <meta name="theme-color" content="#fffdf8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>FEBORIQ · 페보리큐 — Android 게임과 도구</title>
@@ -27,9 +27,10 @@ nav a:hover,.quiet:hover,.legal a:hover,footer a:hover{color:#bd3900}
 .intro{position:relative;z-index:1;padding-block:clamp(65px,6.4vw,108px)}
 .eyebrow{font:700 12px/1.3 ui-monospace,monospace;letter-spacing:.15em;display:flex;align-items:center;gap:13px}
 .eyebrow:before{content:"";display:inline-block;width:28px;height:12px;transform:skew(-27deg);background:repeating-linear-gradient(90deg,var(--orange) 0 6px,transparent 6px 10px)}
-h1{font-size:clamp(42px,5.2vw,78px);line-height:1.16;letter-spacing:-.072em;font-weight:900;margin:24px 0 20px}
+h1{font-size:clamp(36px,4.9vw,78px);line-height:1.16;letter-spacing:-.072em;font-weight:900;margin:24px 0 20px}
 h1 span{color:var(--orange)}
-.lead{font-size:clamp(16px,1.35vw,20px);color:#41536d;line-height:1.75}
+.lead b{color:var(--ink);white-space:nowrap}
+.lead{max-width:min(46%,25em);font-size:clamp(16px,1.35vw,20px);color:#41536d;line-height:1.75}
 .actions{margin-top:34px;gap:30px;font-weight:750;font-size:15px}
 .button{display:inline-flex;align-items:center;gap:24px;background:var(--ink);color:white;border-radius:12px;padding:14px 23px}
 .button:hover{background:#114584}
@@ -41,20 +42,24 @@ h1 span{color:var(--orange)}
 h2{font-size:clamp(32px,3vw,46px);line-height:1.25;letter-spacing:-.055em;font-weight:850}
 .section{gap:12px;margin-bottom:28px}
 .section small{font:700 12px monospace;letter-spacing:.1em;color:#526680}
-.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.grid article{grid-column:span 2}
+.grid article:nth-child(n+4){grid-column:span 3}
+.app small{display:block;color:#a33d11;font-size:13px;font-weight:700;margin-top:20px}
 article{display:flex;flex-direction:column;background:white;box-shadow:0 4px 16px #18396207;border:1px solid #dce4ee;border-radius:21px;position:relative}
 article:hover{border-color:#97abc7}
 .app{padding:24px 21px 18px;flex:1}
 .app:after{position:absolute;right:20px;top:15px;content:"↗";font-size:22px;color:#5e7694}
 .app:hover:after{color:#ce430a}
 .app img{display:block;border-radius:23%;box-shadow:0 4px 10px #081f4919;width:clamp(72px,6vw,88px);height:auto}
-h3{font-size:clamp(19px,1.55vw,24px);line-height:1.25;margin:22px 0 11px;letter-spacing:-.055em}
+h3{font-size:clamp(19px,1.55vw,24px);line-height:1.25;margin:4px 0 11px;letter-spacing:-.055em}
 .app p{font-size:15px;color:var(--soft);line-height:1.65}
 .legal{margin:0 20px;border-top:1px solid #e1e7f0;display:flex;flex-wrap:wrap;gap:0 14px;font-size:13px;color:#465c78}
 .legal a{padding-block:14px}
 #story{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding-block:86px}
 #story h2{margin:24px 0 18px}
 #story p{color:var(--soft);font-size:18px}
+#story p+p{margin-top:16px}
 dl{margin:0}
 dl div{display:flex;align-items:center;gap:22px;padding:15px 0;border-bottom:1px solid #d3dce4}
 dt{font:italic 850 28px/1.5 Arial,sans-serif;width:72px;flex:none;letter-spacing:-.04em}
@@ -65,12 +70,12 @@ footer .wrap{gap:20px;flex-wrap:wrap;padding-block:42px}
 footer a{border-bottom:1px solid #a9bdd9}
 footer a:hover{color:#ffc290}
 footer small{color:#c6d5ec}
-@media(max-width:1170px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:880px){.art{left:51%;width:49%}.lead{max-width:47%}.lead br{display:none}.grid{grid-template-columns:repeat(2,1fr)}#story{gap:5%}}
+
+@media(max-width:880px){.art{left:51%;width:49%}.lead{max-width:47%}.grid{grid-template-columns:repeat(2,1fr)}.grid article,.grid article:nth-child(n+4){grid-column:auto}.grid article:last-child{grid-column:1/-1}#story{gap:5%}}
 @media(max-width:720px){
 header{height:68px}.word{font-size:19px;gap:3px}.word img{width:42px}nav{font-size:13px;gap:16px}
-.intro{padding:46px 0 0}.lead{max-width:100%;font-size:15px}.lead br{display:block}
-h1{font-size:clamp(35px,9.6vw,53px);margin:18px 0 14px}.actions{margin-top:22px;font-size:14px;gap:22px}.button{padding:12px 18px}
+.intro{padding:46px 0 0}.lead{max-width:100%;font-size:15px}
+h1{font-size:clamp(30px,9vw,53px);margin:18px 0 14px}.actions{margin-top:22px;font-size:14px;gap:16px;flex-wrap:wrap}.button{padding:12px 14px;gap:12px}
 .art{position:relative;left:0;width:100%;height:clamp(215px,59vw,310px)}.flame{width:min(79%,465px);top:49%}.track{width:112%}
 #apps{padding:40px 0}.grid{gap:12px}.app{padding:18px 15px}.app:after{right:10px;top:9px;font-size:18px}.app img{width:64px}
 .legal{margin:0 14px;gap:4px 10px;font-size:12px}.app p{font-size:14px}#story{grid-template-columns:1fr;padding-block:52px;gap:20px}
@@ -78,8 +83,8 @@ h1{font-size:clamp(35px,9.6vw,53px);margin:18px 0 14px}.actions{margin-top:22px;
 }
 @media(max-width:510px){
 .grid{grid-template-columns:1fr}.app{display:grid;grid-template-columns:70px 1fr;gap:6px 14px;padding:21px}
-.app img{grid-row:span 2;width:70px}h3{margin:0}.app:after{right:18px;top:14px}.legal{margin:0 21px;gap:18px;font-size:13px}
-.legal a{padding-block:11px}.section{margin-bottom:18px}.section small{letter-spacing:0}
+.app small{margin:0}.app img{grid-row:span 3;width:70px}h3{margin:0}.app:after{right:18px;top:14px}.legal{margin:0 21px;gap:18px;font-size:13px}
+.legal a{padding-block:11px}.section{margin-bottom:18px}.section small{letter-spacing:0;flex:none}.section h2{font-size:clamp(21px,6vw,30px)}
 }
 @media(max-width:365px){.word img{display:none}nav{gap:11px}.app{grid-template-columns:53px 1fr;padding:17px 14px}.app img{width:53px}.app:after{display:none}}
 </style>
@@ -92,10 +97,10 @@ h1{font-size:clamp(35px,9.6vw,53px);margin:18px 0 14px}.actions{margin-top:22px;
 <main>
 <section class="hero" aria-labelledby="headline">
 <div class="wrap intro">
-<div class="eyebrow">FEBORIQ · ANDROID APPS</div>
-<h1 id="headline">좋아하는 것들을<br>앱으로 만듭니다<span>.</span></h1>
-<p class="lead">한 수에 몰입하는 게임부터 일상을 돕는 작은 도구까지.<br>페보리큐가 만드는 안드로이드 앱을 만나보세요.</p>
-<div class="actions"><a href="#apps" class="button">앱 둘러보기 <span aria-hidden="true">↓</span></a><a href="#story" class="quiet">이름에 담긴 이야기</a></div>
+<div class="eyebrow">FEBORIQ · 안드로이드 앱 개발 브랜드</div>
+<h1 id="headline">게임과 생활 도구를<br>만드는 페보리큐<span>.</span></h1>
+<p class="lead">체스, 5mok 오목, 장기와 전략 게임 <b>텍스트 전선 2013</b>을 개발했습니다. 생활 도구 <b>AutoRun</b>은 자주 쓰는 앱을 원하는 순간에 열도록 도와줍니다.</p>
+<div class="actions"><a href="#apps" class="button">개발한 앱 보기 <span aria-hidden="true">↓</span></a><a href="#story" class="quiet">이름에 담긴 이야기</a></div>
 </div>
 <div class="art" aria-hidden="true">
 <svg class="track" viewBox="0 0 800 560" fill="none" preserveAspectRatio="none">
@@ -120,32 +125,33 @@ h1{font-size:clamp(35px,9.6vw,53px);margin:18px 0 14px}.actions{margin-top:22px;
 </div>
 </section>
 <section id="apps"><div class="wrap">
-<div class="section"><h2>페보리큐 앱</h2><small>04 GAMES &amp; 01 TOOL</small></div>
+<div class="section"><h2>페보리큐가 만든 앱</h2><small>게임 4종 · 도구 1종</small></div>
 <div class="grid">
 <article aria-label="체스">
-<a class="app" href="chess/intro/"><img src="chess/icon.png" alt="" width="84" height="84"><h3>체스</h3><p>로봇 기물과 함께 두는 8×8 체스. 캐슬링부터 폰 승격까지 직접 읽어보세요.</p></a>
+<a class="app" href="chess/intro/"><img src="chess/icon.png" alt="" width="84" height="84"><small>보드게임 · 로봇 기물</small><h3>체스</h3><p>로봇 기물로 컴퓨터와 대국합니다. 친선경기에서 상대 급수를 바꿔 가며 오프닝을 연습하고, 급수경기에서 실력을 확인할 수 있습니다.</p></a>
 <div class="legal"><a href="chess/policy/">개인정보처리방침</a><a href="chess/policy/terms/">이용약관</a></div>
 </article>
 <article aria-label="5mok · 오목">
-<a class="app" href="fivemok/intro/"><img src="fivemok/icon.png" alt="" width="84" height="84"><h3>5mok · 오목</h3><p>15×15 바둑판에서 다섯 돌을 이으세요. 한 수로 공격과 수비가 뒤바뀝니다.</p></a>
+<a class="app" href="fivemok/intro/"><img src="fivemok/icon.png" alt="" width="84" height="84"><small>보드게임 · 15×15</small><h3>5mok · 오목</h3><p>15×15 바둑판에서 정확히 다섯 돌을 잇는 오목입니다. 친선경기에서는 상대 급수와 제한 시간을 직접 정할 수 있습니다.</p></a>
 <div class="legal"><a href="fivemok/policy/">개인정보처리방침</a><a href="fivemok/policy/terms/">이용약관</a></div>
 </article>
 <article aria-label="장기">
-<a class="app" href="janggi/intro/"><img src="janggi/icon.png" alt="" width="84" height="84"><h3>장기</h3><p>마와 상을 배치하고 초의 첫 수를 두세요. 컴퓨터가 맡은 한과 겨룹니다.</p></a>
+<a class="app" href="janggi/intro/"><img src="janggi/icon.png" alt="" width="84" height="84"><small>보드게임 · 전통 장기</small><h3>장기</h3><p>초를 맡아 컴퓨터가 이끄는 한과 겨룹니다. 마와 상을 놓는 네 가지 차림 중 하나를 고르는 순간부터 전략이 달라집니다.</p></a>
 <div class="legal"><a href="janggi/policy/">개인정보처리방침</a><a href="janggi/policy/terms/">이용약관</a></div>
 </article>
 <article aria-label="텍스트 전선 2013">
-<a class="app" href="slotdefense/intro/"><img src="slotdefense/icon.png" alt="" width="84" height="84"><h3>텍스트 전선 2013</h3><p>여덟 칸의 부대를 지휘하는 3분 전투. 결정적인 순간에 유닛을 교체하세요.</p></a>
+<a class="app" href="slotdefense/intro/"><img src="slotdefense/icon.png" alt="" width="84" height="84"><small>전략 게임 · 1인 디펜스</small><h3>텍스트 전선 2013</h3><p>3분 동안 여덟 칸의 부대를 지휘합니다. 새로 투입한 유닛이 교체 표적을 모두 공격하기 때문에 누구를 언제 교체할지가 승부를 가릅니다.</p></a>
 <div class="legal"><a href="slotdefense/policy/">개인정보처리방침</a><a href="slotdefense/policy/terms/">이용약관</a></div>
 </article>
 <article aria-label="AutoRun">
-<a class="app" href="autorun/intro/"><img src="autorun/icon.png" alt="" width="84" height="84"><h3>AutoRun</h3><p>부팅, 충전, 블루투스 연결에 맞춰 자주 쓰는 앱을 열도록 설정하세요.</p></a>
+<a class="app" href="autorun/intro/"><img src="autorun/icon.png" alt="" width="84" height="84"><small>생활 도구 · 앱 자동 실행</small><h3>AutoRun</h3><p>차량 블루투스에 연결하면 내비게이션을 열도록 설정할 수 있습니다. 재부팅 후 첫 잠금 해제나 충전기 연결을 실행 조건으로 쓸 수도 있습니다.</p></a>
 <div class="legal"><a href="autorun/policy/">개인정보처리방침</a><a href="autorun/policy/terms/">이용약관</a></div>
 </article>
 </div></div></section>
 <section id="story" class="wrap">
-<div><div class="eyebrow">OUR STORY</div><h2>왜 페보리큐일까요?</h2>
-<p>“2월생인 내가 좋아하는 것들을 만드는 곳.”<br>세 단어에서 마음에 드는 글자를 골라<br>FEBORIQ라는 이름을 지었습니다.</p></div>
+<div><div class="eyebrow">OUR STORY</div><h2>페보리큐의 시작</h2>
+<p>대국 상대가 없어도 장기를 한 판 둘 수 있다면? 차에 타면 내비게이션이 알아서 열린다면? 페보리큐는 일상에서 떠오르는 이런 생각을 안드로이드 앱으로 만듭니다.</p>
+<p>이름에는 ‘2월생인 내가 좋아하는 것들을 만드는 곳’이라는 뜻을 담았습니다.</p></div>
 <dl>
 <div><dt>FEB</dt><dd>생일이 있는 2월, <strong>Feb</strong>ruary</dd></div>
 <div><dt>ORI</dt><dd>좋아하는 것을 뜻하는 fav<strong>ori</strong>te</dd></div>

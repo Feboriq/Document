@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="페보리큐는 보드게임부터 일상의 작은 도구까지, 좋아하는 것들을 Android 앱으로 만듭니다. 다섯 앱과 FEBORIQ 이름에 담긴 이야기를 만나보세요.">
+<meta name="theme-color" content="#fffdf8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>FEBORIQ · 페보리큐 — Android 게임과 도구</title>
+<link rel="icon" type="image/png" href="common/feboriq.png">
+<style>
+:root{--ink:#08295b;--orange:#ff591d;--paper:#fffdf8;--soft:#51627a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;letter-spacing:-.02em}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #ed6716;outline-offset:5px}
+.wrap{width:min(1240px,89%);margin:auto}
+header,.word,nav,.actions,.section,footer .wrap{display:flex;align-items:center}
+header,footer .wrap,.section{justify-content:space-between}
+header{height:84px;border-bottom:1px solid #11274921}
+.word{font:italic 1000 25px/1 Arial,sans-serif;letter-spacing:-.05em;gap:8px}
+.word img{width:64px;height:auto}
+nav{gap:clamp(18px,3.5vw,54px);font-size:15px;font-weight:700}
+nav a:hover,.quiet:hover,.legal a:hover,footer a:hover{color:#bd3900}
+.hero{position:relative;overflow:hidden;background:linear-gradient(105deg,#fffdf8 34%,#fff9ed 74%,#ffeed8)}
+.intro{position:relative;z-index:1;padding-block:clamp(65px,6.4vw,108px)}
+.eyebrow{font:700 12px/1.3 ui-monospace,monospace;letter-spacing:.15em;display:flex;align-items:center;gap:13px}
+.eyebrow:before{content:"";display:inline-block;width:28px;height:12px;transform:skew(-27deg);background:repeating-linear-gradient(90deg,var(--orange) 0 6px,transparent 6px 10px)}
+h1{font-size:clamp(42px,5.2vw,78px);line-height:1.16;letter-spacing:-.072em;font-weight:900;margin:24px 0 20px}
+h1 span{color:var(--orange)}
+.lead{font-size:clamp(16px,1.35vw,20px);color:#41536d;line-height:1.75}
+.actions{margin-top:34px;gap:30px;font-weight:750;font-size:15px}
+.button{display:inline-flex;align-items:center;gap:24px;background:var(--ink);color:white;border-radius:12px;padding:14px 23px}
+.button:hover{background:#114584}
+.quiet{border-bottom:1px solid;padding-block:3px}
+.art{position:absolute;top:0;bottom:0;left:46%;width:54%;pointer-events:none}
+.track{position:absolute;width:115%;height:100%;left:-9%}
+.flame{position:absolute;width:min(86%,740px);height:auto;left:49%;top:48%;transform:translate(-50%,-50%) rotate(-6deg);filter:drop-shadow(0 22px 18px #df661433)}
+#apps{background:#edf2f8;padding:58px 0 74px}
+h2{font-size:clamp(32px,3vw,46px);line-height:1.25;letter-spacing:-.055em;font-weight:850}
+.section{gap:12px;margin-bottom:28px}
+.section small{font:700 12px monospace;letter-spacing:.1em;color:#526680}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+article{display:flex;flex-direction:column;background:white;box-shadow:0 4px 16px #18396207;border:1px solid #dce4ee;border-radius:21px;position:relative}
+article:hover{border-color:#97abc7}
+.app{padding:24px 21px 18px;flex:1}
+.app:after{position:absolute;right:20px;top:15px;content:"↗";font-size:22px;color:#5e7694}
+.app:hover:after{color:#ce430a}
+.app img{display:block;border-radius:23%;box-shadow:0 4px 10px #081f4919;width:clamp(72px,6vw,88px);height:auto}
+h3{font-size:clamp(19px,1.55vw,24px);line-height:1.25;margin:22px 0 11px;letter-spacing:-.055em}
+.app p{font-size:15px;color:var(--soft);line-height:1.65}
+.legal{margin:0 20px;border-top:1px solid #e1e7f0;display:flex;flex-wrap:wrap;gap:0 14px;font-size:13px;color:#465c78}
+.legal a{padding-block:14px}
+#story{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding-block:86px}
+#story h2{margin:24px 0 18px}
+#story p{color:var(--soft);font-size:18px}
+dl{margin:0}
+dl div{display:flex;align-items:center;gap:22px;padding:15px 0;border-bottom:1px solid #d3dce4}
+dt{font:italic 850 28px/1.5 Arial,sans-serif;width:72px;flex:none;letter-spacing:-.04em}
+dd{margin:0}
+dd strong{color:#c13e00}
+footer{background:#092754;color:white}
+footer .wrap{gap:20px;flex-wrap:wrap;padding-block:42px}
+footer a{border-bottom:1px solid #a9bdd9}
+footer a:hover{color:#ffc290}
+footer small{color:#c6d5ec}
+@media(max-width:1170px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:880px){.art{left:51%;width:49%}.lead{max-width:47%}.lead br{display:none}.grid{grid-template-columns:repeat(2,1fr)}#story{gap:5%}}
+@media(max-width:720px){
+header{height:68px}.word{font-size:19px;gap:3px}.word img{width:42px}nav{font-size:13px;gap:16px}
+.intro{padding:46px 0 0}.lead{max-width:100%;font-size:15px}.lead br{display:block}
+h1{font-size:clamp(35px,9.6vw,53px);margin:18px 0 14px}.actions{margin-top:22px;font-size:14px;gap:22px}.button{padding:12px 18px}
+.art{position:relative;left:0;width:100%;height:clamp(215px,59vw,310px)}.flame{width:min(79%,465px);top:49%}.track{width:112%}
+#apps{padding:40px 0}.grid{gap:12px}.app{padding:18px 15px}.app:after{right:10px;top:9px;font-size:18px}.app img{width:64px}
+.legal{margin:0 14px;gap:4px 10px;font-size:12px}.app p{font-size:14px}#story{grid-template-columns:1fr;padding-block:52px;gap:20px}
+#story p{font-size:16px}.section small{font-size:10px}footer .wrap{flex-direction:column;align-items:flex-start;gap:12px}
+}
+@media(max-width:510px){
+.grid{grid-template-columns:1fr}.app{display:grid;grid-template-columns:70px 1fr;gap:6px 14px;padding:21px}
+.app img{grid-row:span 2;width:70px}h3{margin:0}.app:after{right:18px;top:14px}.legal{margin:0 21px;gap:18px;font-size:13px}
+.legal a{padding-block:11px}.section{margin-bottom:18px}.section small{letter-spacing:0}
+}
+@media(max-width:365px){.word img{display:none}nav{gap:11px}.app{grid-template-columns:53px 1fr;padding:17px 14px}.app img{width:53px}.app:after{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="word" href="./"><img src="common/flame.png" width="64" height="32" alt="">FEBORIQ</a>
+<nav aria-label="주요 메뉴"><a href="#apps">앱</a><a href="#story">브랜드 이야기</a><a href="#contact">문의</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+<div class="wrap intro">
+<div class="eyebrow">FEBORIQ · ANDROID APPS</div>
+<h1 id="headline">좋아하는 것들을<br>앱으로 만듭니다<span>.</span></h1>
+<p class="lead">한 수에 몰입하는 게임부터 일상을 돕는 작은 도구까지.<br>페보리큐가 만드는 안드로이드 앱을 만나보세요.</p>
+<div class="actions"><a href="#apps" class="button">앱 둘러보기 <span aria-hidden="true">↓</span></a><a href="#story" class="quiet">이름에 담긴 이야기</a></div>
+</div>
+<div class="art" aria-hidden="true">
+<svg class="track" viewBox="0 0 800 560" fill="none" preserveAspectRatio="none">
+<defs>
+<linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ff8e2c" stop-opacity="0"/><stop offset=".57" stop-color="#ff9a33" stop-opacity=".45"/><stop offset="1" stop-color="#ff4600" stop-opacity=".85"/></linearGradient>
+<pattern id="flag" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="#ed7125" opacity=".16" d="M0 0h12v12H0zM12 12h12v12H12z"/></pattern>
+</defs>
+<circle cx="410" cy="285" r="228" fill="#ffd183" opacity=".19"/>
+<circle cx="410" cy="285" r="242" stroke="#fa9d44" stroke-dasharray="2 9"/>
+<path d="M655 377h144v96H655zM108 90h96v48h-96z" fill="url(#flag)" transform="skewX(-12)"/>
+<g stroke="url(#a)">
+<path d="M-100 570 Q450 517 860 50" stroke-width="35"/>
+<path d="M-100 540 Q450 487 860 20" stroke-width="5"/>
+<path d="M-100 600 Q450 547 860 80" stroke-width="3"/>
+<path d="M0 647 Q510 547 860 110" stroke-width="12"/>
+<path d="M60 695 Q580 522 860 134" stroke-width="1"/>
+</g>
+<path d="M206 201h-48m80-16h-33m330 219h82m-117 16h47" stroke="#fd7922" stroke-width="4" stroke-linecap="round"/>
+<path fill="#ff8124" d="m445 66 4 14 14 4-14 4-4 14-4-14-14-4 14-4zM124 335l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"/>
+</svg>
+<img class="flame" src="common/flame.png" alt="" width="1774" height="887">
+</div>
+</section>
+<section id="apps"><div class="wrap">
+<div class="section"><h2>페보리큐 앱</h2><small>04 GAMES &amp; 01 TOOL</small></div>
+<div class="grid">
+<article aria-label="체스">
+<a class="app" href="chess/intro/"><img src="chess/icon.png" alt="" width="84" height="84"><h3>체스</h3><p>로봇 기물과 함께 두는 8×8 체스. 캐슬링부터 폰 승격까지 직접 읽어보세요.</p></a>
+<div class="legal"><a href="chess/policy/">개인정보처리방침</a><a href="chess/policy/terms/">이용약관</a></div>
+</article>
+<article aria-label="5mok · 오목">
+<a class="app" href="fivemok/intro/"><img src="fivemok/icon.png" alt="" width="84" height="84"><h3>5mok · 오목</h3><p>15×15 바둑판에서 다섯 돌을 이으세요. 한 수로 공격과 수비가 뒤바뀝니다.</p></a>
+<div class="legal"><a href="fivemok/policy/">개인정보처리방침</a><a href="fivemok/policy/terms/">이용약관</a></div>
+</article>
+<article aria-label="장기">
+<a class="app" href="janggi/intro/"><img src="janggi/icon.png" alt="" width="84" height="84"><h3>장기</h3><p>마와 상을 배치하고 초의 첫 수를 두세요. 컴퓨터가 맡은 한과 겨룹니다.</p></a>
+<div class="legal"><a href="janggi/policy/">개인정보처리방침</a><a href="janggi/policy/terms/">이용약관</a></div>
+</article>
+<article aria-label="텍스트 전선 2013">
+<a class="app" href="slotdefense/intro/"><img src="slotdefense/icon.png" alt="" width="84" height="84"><h3>텍스트 전선 2013</h3><p>여덟 칸의 부대를 지휘하는 3분 전투. 결정적인 순간에 유닛을 교체하세요.</p></a>
+<div class="legal"><a href="slotdefense/policy/">개인정보처리방침</a><a href="slotdefense/policy/terms/">이용약관</a></div>
+</article>
+<article aria-label="AutoRun">
+<a class="app" href="autorun/intro/"><img src="autorun/icon.png" alt="" width="84" height="84"><h3>AutoRun</h3><p>부팅, 충전, 블루투스 연결에 맞춰 자주 쓰는 앱을 열도록 설정하세요.</p></a>
+<div class="legal"><a href="autorun/policy/">개인정보처리방침</a><a href="autorun/policy/terms/">이용약관</a></div>
+</article>
+</div></div></section>
+<section id="story" class="wrap">
+<div><div class="eyebrow">OUR STORY</div><h2>왜 페보리큐일까요?</h2>
+<p>“2월생인 내가 좋아하는 것들을 만드는 곳.”<br>세 단어에서 마음에 드는 글자를 골라<br>FEBORIQ라는 이름을 지었습니다.</p></div>
+<dl>
+<div><dt>FEB</dt><dd>생일이 있는 2월, <strong>Feb</strong>ruary</dd></div>
+<div><dt>ORI</dt><dd>좋아하는 것을 뜻하는 fav<strong>ori</strong>te</dd></div>
+<div><dt>Q</dt><dd>어릴 때 직접 지은 이름 ‘제트피큐’의 마지막 글자</dd></div>
+</dl>
+</section>
+</main>
+<footer id="contact"><div class="wrap"><strong>FEBORIQ · 페보리큐</strong><a href="mailto:kjuns1@naver.com">문의하기 ↗　kjuns1@naver.com</a><small>© 2026 FEBORIQ</small></div></footer>
+</body>
+</html>

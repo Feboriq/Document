@@ -36,6 +36,24 @@ for pattern in ("*.md", "*.html"):
 index = (root / "README.md").read_text()
 pages = (root / ".github/workflows/pages.yml").read_text()
 apps = {path.parent.name for path in root.glob("*/policy") if path.is_dir()}
+home = (root / "index.html").read_text()
+require("(https://feboriq.github.io/document/)" in index, "Missing brand homepage")
+require("for file in index.html common/flame.png common/feboriq.png; do" in pages
+        and 'install -Dm644 "$app/icon.png" "public/$app/icon.png"' in pages, "Check home assets in Pages")
+require("페보리큐" in home and "mailto:kjuns1@naver.com" in home, "Check brand and contact")
+require(not re.search(r"<(script|iframe|form)|\son\w+=", home, re.I), "Keep the homepage static")
+for target in re.findall(r'(?:href|src)="([^"]+)"', home):
+    if target.startswith("#"):
+        require(f'id="{target[1:]}"' in home, f"Missing section {target}")
+    elif not target.startswith("mailto:"):
+        dest = root / target
+        if target.endswith("/"):
+            dest = dest / "index.html"
+        require(dest.is_relative_to(root) and dest.resolve() == dest and dest.is_file(), f"Check {target}")
+for app in apps:
+    for target in ("icon.png", "intro/", "policy/", "policy/terms/"):
+        require(f'"{app}/{target}"' in home, f"Missing homepage link for {app}/{target}")
+print(f"Validated brand homepage and links for {len(apps)} apps.")
 terms = runpy.run_path(str(root / ".github/terms.py"))
 icons = runpy.run_path(str(root / ".github/icons.py"))
 require(apps == set(terms["THEMES"]), "Check the app list for terms")

@@ -32,4 +32,4 @@ The game is for all ages, including children. You can finish the game without pa
 
 FEBORIQ · [kjuns1@naver.com](mailto:kjuns1@naver.com)
 
-If you email us, we use your email address and message to reply. You may also request access, correction or deletion. Identify the game by name and do not send card details, passwords or purchase tokens.
+If you email us, we use your email address and message to reply. Only the developer reads support emails and deletes them 30 days after resolving the inquiry. You may also request access, correction or deletion. Identify the game by name and do not send card details, passwords or purchase tokens.

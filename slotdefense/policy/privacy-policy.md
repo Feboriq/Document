@@ -8,7 +8,7 @@ This is a single-player strategy game against a computer opponent. You can progr
 
 ## Battles and ranks
 
-Unit positions, gold, health and battle logs are processed in memory on your device and disappear when the app process ends. To keep your progress between sessions, the game saves only the highest unlocked rank and master achievement in private app storage. It does not transmit or sell gameplay records.
+The game saves your current and highest unlocked ranks, Master status, points, and ranked and practice win, draw and loss counts in private app storage on your device. To resume an interrupted ranked match, it also saves the starting seed, elapsed time and your summon, sale and swap actions. Battle screens and logs are processed on your device. The game does not transmit or sell gameplay records.
 
 ## Optional developer support
 
@@ -20,7 +20,7 @@ Google Play handles payment details directly. The game does not receive card num
 
 ## Retention and deletion
 
-Rank progress remains on the device until updated or deleted. The app is configured to exclude app data from automatic backup and device transfer. To delete progress, open Android Settings → Apps → 텍스트 전선 2013 → Storage → Clear data, or uninstall the game. Progress cannot be restored. Menu names may vary.
+Progress and match statistics remain on the device until updated or deleted. Saving the result of a ranked match clears its resume data. The app is configured to exclude app data from automatic backup and device transfer. To delete progress, open Android Settings → Apps → 텍스트 전선 2013 → Storage → Clear data, or uninstall the game. Progress cannot be restored. Menu names may vary.
 
 Removing the game does not cancel Google Play orders or erase purchase history. Use Google Play order history and support for order details and refund requests.
 

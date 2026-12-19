@@ -11,18 +11,18 @@
 ## 앱 액세스
 
 1. 로비에서 유닛 아이콘과 ‘공격·처치 정보’를 열어 능력과 게임 규칙을 확인합니다.
-2. 첫 실행 기준 ‘9급 AI · 전투 시작’을 선택합니다. 양측은 빈 진영과 0G로 시작합니다. 골드가 모이면 유닛을 소환합니다. 승리 시 다음 급수가 열립니다.
+2. 첫 실행 기준 ‘9급 AI · 전투 시작’을 선택합니다. 양측은 빈 진영과 0G로 시작합니다. 골드가 모이면 유닛을 소환합니다. 급수전은 승리 +1점, 패배·기권 −1점, 무승부 0점입니다. 9급은 0점 아래로 내려가지 않고 2점에 8급으로 승급합니다. 상위 급수에서는 강등도 가능합니다. 1급 4점에 명인이 됩니다. 연습전은 승점에 영향을 주지 않습니다.
 3. 로비의 ‘♡ 개발자 응원하기’에서 일회성 후원 상품을 확인하고 ‘닫기’로 돌아갑니다. 실제 결제는 게임 심사에 필요하지 않습니다.
 
 **심사용 영문 설명**
 
-> No game account, access code or purchase is required. In the lobby, tap “9급 AI · 전투 시작” to start a match against the computer. Wait for gold, then select a unit to summon it. The optional “♡ 개발자 응원하기” dialog uses Google Play for one-time purchases. Tap “닫기” to dismiss it. Purchases grant no gameplay benefits. Product availability depends on Google Play.
+> No game account, access code or purchase is required. In the lobby, tap “9급 AI · 전투 시작” to start a match against the computer. Wait for gold, then select a unit to summon it. Reach two points at Rank 9 to advance. Ranked wins add a point, losses and resignations cost a point, and draws leave points unchanged. Practice does not affect rank. The optional “♡ 개발자 응원하기” dialog uses Google Play for one-time purchases. Tap “닫기” to dismiss it. Purchases grant no gameplay benefits. Product availability depends on Google Play.
 
 ## 데이터 보안
 
 | 항목 | 현재 확인한 처리 | 콘솔 판단 |
 | --- | --- | --- |
-| 앱 활동 · 게임 기록 | 전투 로그는 메모리, 최고 급수·명인은 앱 내부 rank.bin에 저장 | 게임 기록 자체는 기기 전용. 수집·공유 대상에서 제외 |
+| 앱 활동 · 게임 기록 | 전투 로그는 메모리에서 처리. 현재·최고 급수, 명인 여부, 승점, 급수전·연습전 전적과 중단한 급수전 재개 정보는 앱 내부 rank.bin에 저장 | 게임 기록 자체는 기기 전용. 수집·공유 대상에서 제외 |
 | 금융 정보 · 구매 내역 | Google Play에서 상품 ID·구매 상태·토큰을 받고 승인 건의 토큰을 Play로 돌려보내 소비 처리 | 구매 내역 수집 여부 우선 확인. 목적은 앱 기능. 제3자 공유 여부는 아래 기준으로 판단 |
 | 사용자 결제 정보 | 카드 정보는 Google Play가 직접 처리하고 앱이 읽지 않음 | 결제 서비스 직접 수집 예외가 충족되는 카드 정보는 앱 수집으로 신고하지 않음 |
 | 앱 정보 및 성능 · 기기 또는 기타 ID | 앱 자체 광고·분석 코드 없음. 결제 라이브러리 및 전송 구성요소가 병합됨 | 진단, 앱 상호작용, 기기 식별자 전송은 실제 포함 SDK와 설정에서 확인 |

@@ -165,13 +165,14 @@ require(html.unescape(re.sub("<[^>]*>", "", visible)).split() ==
         re.sub(r"^#+ ", "", source, flags=re.M).split(), "JS_AutoRun notice differs from source")
 print("Validated five JS_AutoRun declarations and the public notice.")
 
-# Text Front has a billing module and no signed production candidate yet.
+# Check the five target audience groups declared for Text Front.
+front_ages = "만 6세 이상 대상. **선택** — 6~8세, 9~12세, 13~15세, 16~17세, 만 18세 이상."
 game = root / "slotdefense/policy"
 for name, terms in {
     "privacy-policy.ko.md": ["개인정보처리방침", "구매 토큰", "급수", "삭제", "kjuns1@naver.com"],
     "privacy-policy.md": ["Privacy Policy", "purchase tokens", "rank", "deletion", "kjuns1@naver.com"],
-    "play-console.md": ["아동을 포함한 전 연령", "데이터 보안", "판매자", "금융", "대상 연령", "인앱 구매", "건강", "앱 액세스"],
-    "declarations.md": ["IARC", "가족 정책", "구매 내역", "금융", "판매자", "심사용 영문 설명"],
+    "play-console.md": [front_ages, "데이터 보안", "판매자", "금융", "대상 연령", "인앱 구매", "건강", "앱 액세스"],
+    "declarations.md": [front_ages, "IARC", "가족 정책", "구매 내역", "금융", "판매자", "심사용 영문 설명"],
 }.items():
     f = game / name
     body = f.read_text()

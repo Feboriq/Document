@@ -1,6 +1,6 @@
 # AutoRun · 앱 내 접근 고지 및 동의
 
-`com.feboriq.autorun` · 0.1.0 (1) · [개인정보처리방침](index.html)
+`com.feboriq.autorun` · 1.0.0 (2) · [개인정보처리방침](index.html)
 
 ## 앱 목록 사용 안내
 
